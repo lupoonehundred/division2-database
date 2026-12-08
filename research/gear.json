@@ -1,0 +1,392 @@
+{
+ "new_gearsets": [
+  {
+   "name": "Field General",
+   "cores": "",
+   "pc2": "+15% Weapon Handling",
+   "pc3": "+10% Total Armor (+7% PvP), +1 Skill Tier",
+   "pc4": "Helping Hand: The last enemy each ally damages is marked and takes 40% Amplified Damage (+15% PvP). When an ally helps kill a marked enemy, all allies get +10% Skill Efficiency per Skill Tier, Bonus Armor equal to 200% of your Total Armor, and +30% Damage to Targets Out of Cover for 10s. Every 60s (paused out of combat) you and allies get an Armor Kit.",
+   "chest_talent": "Blitz: Raises the Out of Cover bonus to 45% (15% PvP).",
+   "backpack_talent": "Water Boy: Cuts the Armor Kit timer to 30 seconds.",
+   "source": "",
+   "released": "Y8S4 Spearfall (Nov 26, 2026)",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-pts-guide-all-changes-new-gear-and-dates/"
+  },
+  {
+   "name": "Apex Protocol",
+   "cores": "Mixed",
+   "pc2": "+10% Weapon Damage, +10% Skill Damage",
+   "pc3": "+15% Weapon Handling, +15% Hazard Protection",
+   "pc4": "Apex Engine: Weapon hits build stacks; at 50 stacks they are consumed for a bonus stack (max 3) giving +1 Skill Tier and +65% Weapon Damage for 60s and 10s skill cooldown reduction. Stacks decay; deploying a Guardian skill pauses decay for 10s. (Figures conflict between sources: lfcarry says 100 hits/30s.)",
+   "chest_talent": "Veer Override: At maximum Apex Engine stacks, enemies damaged by your skills are marked for 10s and take +20% Amplified Damage.",
+   "backpack_talent": "Veer Failsafe: +5% Armor on Kill and +10% Skill Damage per Apex Engine bonus stack.",
+   "source": "Drops from the five Central Park Guardians in Hunt/Containment (per lfcarry; unconfirmed by other sources)",
+   "released": "Echoes of Central Park (Nov 3, 2026, TU Y8S3.3)",
+   "source_url": "https://divgaming.com/division-2/gear-sets/apex-protocol/ ; https://lfcarry.com/guides/division-2-apex-protocol"
+  }
+ ],
+ "new_brands": [],
+ "new_gear_items": [
+  {
+   "slot": "Chest",
+   "brand": "",
+   "name": "Iron Will",
+   "kind": "exotic",
+   "talent": "Resolved: Your next body shot counts as a headshot. Cooldown 2s PvE / 3s PvP. Requires an MMR, Rifle or Pistol equipped.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S3 Season Pass free track",
+   "released": "Y8S3 Red Horizon (Patch 2.34)",
+   "notes": "",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "slot": "Gloves",
+   "brand": "",
+   "name": "Loaded for Bear",
+   "kind": "exotic",
+   "talent": "Afterburn: Stacks are applied to hit enemies; reloading consumes stacks for Weapon Damage.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S3 Climax mission exclusive reward (arrived later in season)",
+   "released": "Y8S3 Red Horizon",
+   "notes": "",
+   "source_url": "https://keengamer.com/articles/guides/the-division-2-y8s3-red-horizon-full-update-guide/"
+  },
+  {
+   "slot": "Mask",
+   "brand": "",
+   "name": "Forward Observer",
+   "kind": "exotic",
+   "talent": "Strike Order: Aiming at an enemy pulses and marks it for 1s (2s PvP); mark lasts 4s. Marked enemies take 10% Amplified Damage from all sources (+8% PvP). When a marked enemy dies, each ally involved in the kill repairs 10% of their Total Armor (20% PvP).",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S4 Spearfall Season Pass free track",
+   "released": "Y8S4 Spearfall (Nov 26, 2026)",
+   "notes": "",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-pts-guide-all-changes-new-gear-and-dates/"
+  },
+  {
+   "slot": "Chest",
+   "brand": "Imminence Armaments",
+   "name": "Trick Shot",
+   "kind": "named",
+   "talent": "Perfect Reassigned: A kill adds 1 round of random special ammo to your sidearm. Cooldown 8s.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S3 Season Pass (free track has 4 named gear items; specific track not stated)",
+   "released": "Y8S3 Red Horizon (Patch 2.34)",
+   "notes": "",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "slot": "Chest",
+   "brand": "Richter & Kaiser GmbH",
+   "name": "Rushdown",
+   "kind": "named",
+   "talent": "Tag Team: The last enemy damaged by a skill is marked; weapon damage to it consumes the mark to reduce active cooldowns by 12s. Cooldown 4s.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "",
+   "released": "Y8S3 Red Horizon (Patch 2.34)",
+   "notes": "",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "slot": "Backpack",
+   "brand": "Airaldi Holdings",
+   "name": "Melon Baller",
+   "kind": "named",
+   "talent": "Perfect Concussion: Headshots raise weapon damage by 20% for 1.5s (5s with marksman rifles). Headshot kills raise it by 15% for 10s.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "",
+   "released": "Y8S3 Red Horizon (Patch 2.34)",
+   "notes": "",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "slot": "Backpack",
+   "brand": "5.11 Tactical",
+   "name": "Keeper",
+   "kind": "named",
+   "talent": "Perfect Protector: When your shield takes damage, you gain +25% bonus armor and allies gain +35% of your armor for 3s. Cooldown 3s.",
+   "description": "",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "",
+   "released": "Y8S3 Red Horizon (Patch 2.34)",
+   "notes": "",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "slot": "Knees",
+   "brand": "5.11 Tactical",
+   "name": "Magnet",
+   "kind": "named",
+   "talent": "",
+   "description": "Perfect attribute: +30% Incoming Repairs",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S4 Spearfall Season Pass free track",
+   "released": "Y8S4 Spearfall",
+   "notes": "",
+   "source_url": "https://games.gg/tom-clancys-the-division-2/guides/all-new-exotics-gear-and-talents/"
+  },
+  {
+   "slot": "Holster",
+   "brand": "Belstone Armory",
+   "name": "Siphon",
+   "kind": "named",
+   "talent": "",
+   "description": "Perfect attribute: +30% Incoming Repairs",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S4 Spearfall Season Pass free track",
+   "released": "Y8S4 Spearfall",
+   "notes": "",
+   "source_url": "https://games.gg/tom-clancys-the-division-2/guides/all-new-exotics-gear-and-talents/"
+  },
+  {
+   "slot": "Gloves",
+   "brand": "Gila Guard",
+   "name": "Thrive",
+   "kind": "named",
+   "talent": "",
+   "description": "Perfect attribute: +50% Health",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S4 Spearfall Season Pass free track",
+   "released": "Y8S4 Spearfall",
+   "notes": "",
+   "source_url": "https://games.gg/tom-clancys-the-division-2/guides/all-new-exotics-gear-and-talents/"
+  },
+  {
+   "slot": "Holster",
+   "brand": "Palisade Steelworks",
+   "name": "Hearty",
+   "kind": "named",
+   "talent": "",
+   "description": "Perfect attribute: +50% Health",
+   "core": "",
+   "minor1": "",
+   "minor2": "",
+   "minor3": "",
+   "source": "Y8S4 Spearfall Season Pass free track",
+   "released": "Y8S4 Spearfall",
+   "notes": "",
+   "source_url": "https://games.gg/tom-clancys-the-division-2/guides/all-new-exotics-gear-and-talents/"
+  }
+ ],
+ "new_gear_talents": [],
+ "fixes": [
+  {
+   "table": "gearsets",
+   "name": "Core Strength",
+   "field": "released",
+   "value": "Y8S1 Rise Up (Patch 2.24)",
+   "source_url": "https://mp1st.com/news/the-division-2-year-8-rise-up-update-unleashed-via-patch-2-24"
+  },
+  {
+   "table": "gearsets",
+   "name": "Ember Engine",
+   "field": "released",
+   "value": "Y8S3 Red Horizon (Patch 2.34)",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-red-horizon-update-deployed-on-august-27-patch-2-34"
+  },
+  {
+   "table": "gear_items",
+   "name": "Investor",
+   "field": "source",
+   "value": "Y8S1 Rise Up Season Pass free track",
+   "source_url": "https://news.ubisoft.com/en-gb/article/66V3C2syuDtwNoYQmnVHbW/play-the-division-2-rise-up-today"
+  },
+  {
+   "table": "gear_items",
+   "name": "Investor",
+   "field": "released",
+   "value": "Y8S1 Rise Up (Patch 2.24)",
+   "source_url": "https://mp1st.com/news/the-division-2-year-8-rise-up-update-unleashed-via-patch-2-24"
+  },
+  {
+   "table": "gear_items",
+   "name": "Robin",
+   "field": "released",
+   "value": "Y8S1 Rise Up (Patch 2.24)",
+   "source_url": "https://mp1st.com/news/the-division-2-year-8-rise-up-update-unleashed-via-patch-2-24"
+  },
+  {
+   "table": "gear_items",
+   "name": "Bulldog",
+   "field": "released",
+   "value": "Y8S1 Rise Up (Patch 2.24)",
+   "source_url": "https://mp1st.com/news/the-division-2-year-8-rise-up-update-unleashed-via-patch-2-24"
+  },
+  {
+   "table": "gear_items",
+   "name": "Nurse's Kneepads",
+   "field": "released",
+   "value": "Y8S2 Into the Dark",
+   "source_url": "https://keengamer.com/articles/guides/the-division-2-y8s2-into-the-dark-full-update-guide/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Heartbreaker",
+   "field": "released",
+   "value": "TU 15 (May 2022)",
+   "source_url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/21eVYKAAC5FS0WzeNSOpAE/title-update-15-patch-notes"
+  },
+  {
+   "table": "gearsets",
+   "name": "Hunter's Fury",
+   "field": "released",
+   "value": "TU 11 (Patch 1.27, Sep 22, 2020)",
+   "source_url": "https://mp1st.com/?p=134718"
+  },
+  {
+   "table": "gearsets",
+   "name": "Cavalier",
+   "field": "released",
+   "value": "Y5S1 Broken Wings (Jun 2023)",
+   "source_url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/2ds4tuZY2fS5x4qSzfmqjX/year-5-season-1-broken-wings"
+  },
+  {
+   "table": "gearsets",
+   "name": "Ortiz: Exuro",
+   "field": "released",
+   "value": "Y5S2 Puppeteers",
+   "source_url": "https://www.sportskeeda.com/mmo/the-division-2-exuro-gear-set-talents-unlock"
+  },
+  {
+   "table": "gearsets",
+   "name": "Aegis",
+   "field": "released",
+   "value": "Y5S3 Vanguard (Patch 1.64)",
+   "source_url": "https://www.psu.com/news/the-division-2-update-1-64-patch-notes-revealed-for-year-5-season-3-content/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Breaking Point",
+   "field": "released",
+   "value": "Y6S1 First Rogue (TU 21)",
+   "source_url": "https://www.sportskeeda.com/mmo/division-2-y6s1-patch-notes-first-rogue-update-new-items-world-tier-removal-endgame-unification"
+  },
+  {
+   "table": "gearsets",
+   "name": "Refactor",
+   "field": "released",
+   "value": "Y6S3 (TU 23)",
+   "source_url": "https://shiftdelete.net/en/the-division-2-update-y6s3-patch-notes"
+  },
+  {
+   "table": "gearsets",
+   "name": "Rigger",
+   "field": "released",
+   "value": "TU 12 (Patch 1.29)",
+   "source_url": "https://www.newsweek.com/division-2-update-1-29-title-update-12-patch-notes-1552921"
+  },
+  {
+   "table": "gearsets",
+   "name": "Measured Assembly",
+   "field": "released",
+   "value": "Y7S1 (TU 24)",
+   "source_url": "https://mp1st.com/news/the-division-2-y7s1-pts-patch-notes-reveal-major-changes"
+  },
+  {
+   "table": "gearsets",
+   "name": "Virtuoso",
+   "field": "released",
+   "value": "TU 22 (Y6S2; seen in PTS notes, verify)",
+   "source_url": "https://mp1st.com/news/the-division-2-tu22-pts-phase-1-patch-notes-are-out-new-gear-weapons-and-more-detailed"
+  },
+  {
+   "table": "gearsets",
+   "name": "Eclipse Protocol",
+   "field": "released",
+   "value": "TU 10 (Patch 1.24, Jun 2020)",
+   "source_url": "https://gamespot.com/articles/the-division-2-update-10-patch-notes-new-exotics-w/1100-6478486/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Future Initiative",
+   "field": "released",
+   "value": "TU 10 (Operation Iron Horse raid, Jun 30, 2020)",
+   "source_url": "https://www.ubisoft.com/en-gb/game/the-division/the-division-2/news-updates/2JL06m0oxYgWVQqxYeEnld/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Foundry Bulwark",
+   "field": "released",
+   "value": "TU 10 (Operation Iron Horse raid, Jun 30, 2020)",
+   "source_url": "https://www.ubisoft.com/en-gb/game/the-division/the-division-2/news-updates/2JL06m0oxYgWVQqxYeEnld/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Aces & Eights",
+   "field": "released",
+   "value": "TU 3 (Operation Dark Hours, May 2019)",
+   "source_url": "https://www.gamespot.com/articles/the-division-2s-first-raid-is-live-along-with-a-ne/1100-6466917/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Tip of the Spear",
+   "field": "released",
+   "value": "TU 3 (Operation Dark Hours, May 2019)",
+   "source_url": "https://www.gamespot.com/articles/the-division-2s-first-raid-is-live-along-with-a-ne/1100-6466917/"
+  },
+  {
+   "table": "gearsets",
+   "name": "Negotiator's Dilemma",
+   "field": "released",
+   "value": "TU 3 (Operation Dark Hours, May 2019)",
+   "source_url": "https://www.gamespot.com/articles/the-division-2s-first-raid-is-live-along-with-a-ne/1100-6466917/"
+  },
+  {
+   "table": "gearsets",
+   "name": "True Patriot",
+   "field": "released",
+   "value": "Y1 (Apr 5, 2019)",
+   "source_url": "https://www.pcgamesn.com/the-division-2/gear-sets-bonuses-list"
+  },
+  {
+   "table": "gearsets",
+   "name": "Hard Wired",
+   "field": "released",
+   "value": "Y1 (Apr 5, 2019)",
+   "source_url": "https://www.pcgamesn.com/the-division-2/gear-sets-bonuses-list"
+  },
+  {
+   "table": "gearsets",
+   "name": "Ongoing Directive",
+   "field": "released",
+   "value": "Y1 (Apr 5, 2019)",
+   "source_url": "https://www.pcgamesn.com/the-division-2/gear-sets-bonuses-list"
+  }
+ ]
+}

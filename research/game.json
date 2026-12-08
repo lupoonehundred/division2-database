@@ -1,0 +1,380 @@
+{
+ "specializations": [
+  {
+   "name": "Sharpshooter",
+   "released": "Base game (launch, March 2019)",
+   "signature_weapon": "TAC-50 C Rifle",
+   "signature_weapon_type": "Sniper rifle",
+   "grenade": "Flashbang",
+   "summary": "Launch specialization. Unlocks Sharpshooter 93R sidearm, Marksman uniform, Digital Scope. Per 2019 launch-era article; later updates may differ.",
+   "perks": [
+    {
+     "name": "One in the Head",
+     "description": "+25% headshot damage"
+    },
+    {
+     "name": "Deft Hands",
+     "description": "+30% reload speed"
+    },
+    {
+     "name": "Breath Control",
+     "description": "+30% stability, less recoil"
+    }
+   ],
+   "source_url": "https://www.shacknews.com/article/110472/all-specializations-and-signature-weapons-in-the-division-2"
+  },
+  {
+   "name": "Demolitionist",
+   "released": "Base game (launch, March 2019)",
+   "signature_weapon": "M32A1 Multi-shot Grenade Launcher",
+   "signature_weapon_type": "Grenade launcher",
+   "grenade": "Fragmentation",
+   "summary": "Launch specialization. Unlocks Diceros Special .357 revolver, Small Laser Pointer, Demolitionist uniform. Launch-era info.",
+   "perks": [
+    {
+     "name": "Explosive Ordinance",
+     "description": "+25% explosive damage"
+    },
+    {
+     "name": "Artillery",
+     "description": "Turret launches explosives at nearby targets"
+    },
+    {
+     "name": "40 mm Grenade Acquisition",
+     "description": "Explosive kills drop Signature Weapon ammo"
+    }
+   ],
+   "source_url": "https://www.shacknews.com/article/110472/all-specializations-and-signature-weapons-in-the-division-2"
+  },
+  {
+   "name": "Survivalist",
+   "released": "Base game (launch, March 2019)",
+   "signature_weapon": "Explosive Tipped Crossbow",
+   "signature_weapon_type": "Crossbow",
+   "grenade": "Incendiary",
+   "summary": "Launch specialization. Unlocks Survivalist D50 Magnum revolver, Infantry 5.56 Magazine, Survivalist uniform. Launch-era info.",
+   "perks": [
+    {
+     "name": "Elite Defense",
+     "description": "+20% protection from Elite enemies"
+    },
+    {
+     "name": "Triage Specialist",
+     "description": "+25% healing from group members"
+    },
+    {
+     "name": "Magnetic Disc",
+     "description": "Shorter Seeker Mine cooldown"
+    },
+    {
+     "name": "Explosive Bolt Acquisition",
+     "description": "Status-effect kills grant Signature Weapon ammo"
+    }
+   ],
+   "source_url": "https://www.shacknews.com/article/110472/all-specializations-and-signature-weapons-in-the-division-2"
+  },
+  {
+   "name": "Gunner",
+   "released": "Post-launch, Year 1 (2019); Year 1 Pass or 5-stage Special Field Research or store pack",
+   "signature_weapon": "Minigun",
+   "signature_weapon_type": "Minigun (LMG-class heavy)",
+   "grenade": "Riot Foam",
+   "summary": "First post-launch specialization; signature skill Banshee (Pulse variant). Considered a tank role. Release timing taken from search-result summaries of Ubisoft/PC Gamer pages, not read directly.",
+   "perks": [
+    {
+     "name": "A Good Offence",
+     "description": "Bonus armor per bullet fired from signature weapon, capped at 50%"
+    },
+    {
+     "name": "Minigun Ammo Acquisition",
+     "description": "Killing multiple enemies without releasing trigger adds ammo"
+    }
+   ],
+   "source_url": "https://www.pcgamesn.com/the-division-2/the-division-2-specializations"
+  },
+  {
+   "name": "Technician",
+   "released": "Post-launch, Year 1 Episode 2 (Ubisoft post dated 10 Oct 2019)",
+   "signature_weapon": "Multi Missile Launcher (P-017)",
+   "signature_weapon_type": "Missile launcher",
+   "grenade": "EMP",
+   "summary": "Comes with Maxim 9 sidearm and Artificer Hive variant (affects friendly skills). Grenade per PCGamesN.",
+   "perks": [
+    {
+     "name": "Guided Missiles",
+     "description": "Warheads track foes"
+    }
+   ],
+   "source_url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/72QDo5hg6DSrOESF2fPJzU/specialization-5-technician"
+  },
+  {
+   "name": "Firewall",
+   "released": "Post-launch, Year 1 Episode 3 (Ubisoft post dated 29 Jan 2020)",
+   "signature_weapon": "K8-JetStream Flamethrower",
+   "signature_weapon_type": "Flamethrower",
+   "grenade": "Cluster",
+   "summary": "Comes with Firestarter sawed-off shotgun sidearm and Striker Shield skill variant. Grenade per PCGamesN.",
+   "perks": [
+    {
+     "name": "High-Octane",
+     "description": "Custom gasoline mixture fired in a 15m arc"
+    }
+   ],
+   "source_url": "https://www.ubisoft.com/en-sg/game/the-division/news-updates/4SiqeEj2nnSCuxPi2hFSm5/specialization-6-firewall"
+  }
+ ],
+ "current_state": {
+  "year_season": "Year 8 Season 4",
+  "season_name": "Spearfall",
+  "title_update": "Not confirmed as a number; Ubisoft/outlets label it Y8S4 (sub-updates Y8S4.1/.2/.3 mentioned). Patch numbers: Y8S1 was 2.24, Y7S3 was 2.15.",
+  "level_cap": "40 (Ubisoft Y6S1: all owners can reach level 40; Spearfall sources do not restate a cap)",
+  "world_tier_cap": "World Tiers removed in Y6S1 (no tier cap)",
+  "gear_score_cap": "Gear Score removed in Y6S1 (no cap)",
+  "summary": "Released 26 Nov 2026 (PTS 13-16 Nov). White Tusk faction (Natalya Sokolova) runs strikes in D.C. with counterfeit Prototype tech and Contra-Augments; 4 new Legendary Main Missions (Air & Space Museum, Space Administration HQ, Grand Washington Hotel, ViewPoint Museum) plus Legendary global difficulty in open world; Escalation reworked (3 Directives: Marked, Core Build, Collaboration; fewer tiers; personal Player Rating; unlocks at level 40); Prototype Gear direct Augment choice and Prototype Schematics; White Tusk Kill Squads in Retaliation. New: August exotic AR (Convergent), Forward Observer exotic mask (Strike Order), Field General gear set, Blackout (X-45) and Power Spike (1886) named weapons. Veteran Rewards to 6 Jan 2027. Level/WT/GS caps were taken from Ubisoft Y6S1 notes via search summary; the Y6S1 page itself was not opened.",
+  "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+ },
+ "seasons": [
+  {
+   "label": "Y5S1",
+   "name": "Broken Wings",
+   "released": "2023-06-09",
+   "highlights": "Year 5 launched 9 June 2023 with Descent, a free roguelite mode for all players (start with 3 random weapons, choose encounters, talent powerups, NSA Tech meta currency, Nemesis AI fight). Manhunt twist and Castle Settlement rebuilding.",
+   "source_url": "https://news.ubisoft.com/en-au/article/7d3zsxgAJvZm1KVxdUBD4g/the-division-2-launches-year-5-with-new-descent-gameplay-mode"
+  },
+  {
+   "label": "Y5S2",
+   "name": "Puppeteers",
+   "released": "2023-10-03",
+   "highlights": "Free pass track gave exotic chest Collector (talent Hoarder: grenade capacity, radius, damage) and Iron Lung LMG (talent Ardent Shooting: heat meter ignites enemies). Two named weapons, new talents, a gear set and a brand set. Incursion Paradise Lost at Meret Estate returned.",
+   "source_url": "https://news.ubisoft.com/en-us/article/5PQfYYtady2SN2xVv9dfLG/the-division-2-puppeteers-season-kicks-off-today"
+  },
+  {
+   "label": "Y5S3",
+   "name": "Vanguard",
+   "released": "2024-02-06",
+   "highlights": "Manhunt for Agent Kelso, who went missing in New York. Exotics: Rugged Gauntlets gloves (talent Iron Grip), Mosquito pistol, Vindicator rifle. Aegis gear set (talent Stoic) and Palisade Steelworks brand set. Project Resolve quality update.",
+   "source_url": "https://news.ubisoft.com/en-us/article/1GJMKtAaxbm8JkQ5P1oVU0/the-division-2-year-5-season-3-vanguard-starts-today"
+  },
+  {
+   "label": "Y5S4",
+   "name": "Black Diamond",
+   "released": "",
+   "highlights": "Announced in the April 2023 roadmap as a story DLC season (new zones, main missions, new endgame structure). No source read confirms it launched as described; Ubisoft's Year 6 Road Ahead post does not mention it and says Year 6 starts 11 June 2024.",
+   "source_url": "https://mp1st.com/news/the-division-2-year-5-roadmap-revealed-with-s1-starting-in-june-new-story-dlc-incoming-in-season-4"
+  },
+  {
+   "label": "Y6S1",
+   "name": "First Rogue",
+   "released": "2024-06-11",
+   "highlights": "Title Update 21 / Update 1.71. Breaking Point gear set, Zwiadowka brand set; exotics Overlord shotgun (talent Capitulate) and Acosta's Kneepads (Escape Plan); Diamondback rework; named Thorn (SPAS-12) and Like Glue (Super 90). World Tiers and Gear Score removed.",
+   "source_url": "https://mp1st.com/news/the-division-2-year-6-season-1-launches-june-11-patch-notes-and-new-content-listed"
+  },
+  {
+   "label": "Y6S2",
+   "name": "Shades of Red",
+   "released": "2024-10-28",
+   "highlights": "Seasons 2.0 seasonal journey (7 missions, 8 objectives each, open to all). Manhunt: Keener in White House custody asks agents to find his former team starting with Theo Parnell. Modifier Point Blank. Named Drill Carbine 7 and Cricket GR9, Virtuoso gear set, Centurion's Scabbard exotic holster.",
+   "source_url": "https://www.ubisoft.com/en-gb/game/the-division/news-updates/6xHUrSJ9z828rDyJSwzG2V/year-6-season-2-shades-of-red"
+  },
+  {
+   "label": "Y6S3",
+   "name": "Burden of Truth",
+   "released": "2025-02-25",
+   "highlights": "Search for Alani Kelso. Exotics: Oxpecker SMG (+15% damage vs status-effected enemies), Exodus gloves (Smoke Screen), Birdie's Quick Fix backpack (Master Climax Mission reward, can drop on any difficulty). Refactor gear set, new modifiers, expanded stash.",
+   "source_url": "https://news.ubisoft.com/en-us/article/2FHrPWGny0AhAF73S7LNKR/the-division-2-new-season-burden-of-truth-launches-february-25"
+  },
+  {
+   "label": "Y7S1",
+   "name": "Crossroads",
+   "released": "2025-05-27",
+   "highlights": "Launched with the Battle for Brooklyn DLC (Brooklyn Heights and Dumbo, 3 main missions, 4 world missions, 2 story missions; Smart Cover skill with Precision and Fortified variants; Purple Flame corrosion weapon used by Cleaners and Rikers; Catalyst exotic mask). Season is free; modifiers recall the first Division; increased season pass XP.",
+   "source_url": "https://news.ubisoft.com/en-us/article/2T6LXR7DhnOS3WM66oY1Kl/the-division-2-battle-for-brooklyn-dlc-coming-may-27"
+  },
+  {
+   "label": "Y7S2",
+   "name": "The Pact",
+   "released": "2025-09-09",
+   "highlights": "Retaliation permanent open-world activity (control points), new global modifiers, gear sets. Enemy factions joined forces.",
+   "source_url": "https://insider-gaming.com/the-division-2-year-7-roadmap-gamescom/"
+  },
+  {
+   "label": "Y7S3",
+   "name": "Mutiny",
+   "released": "2025-12-02",
+   "highlights": "Patch 2.15. NPC companions (Assault, Medic, Engineer), Command Link modifier; Concentrated Company gear set, Unit Alloys brand set; exotics Talent Transfusion, Talent Bond, Sheriff (Super 90); named Lockdown and Froth.",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-y7s3-mutiny-update-unleashed-via-patch-2-15"
+  },
+  {
+   "label": "Y8S1",
+   "name": "Rise Up",
+   "released": "2026-04-02",
+   "highlights": "Patch 2.24. Escalation introduced as permanent harder tier; Black Tusk faction in Retaliation; crossplay for Retaliation matchmaking. (One source called it 'Road Ahead'; Ubisoft post title says Rise Up.)",
+   "source_url": "https://news.ubisoft.com/en-gb/article/66V3C2syuDtwNoYQmnVHbW/play-the-division-2-rise-up-today"
+  },
+  {
+   "label": "Y8S2",
+   "name": "Into the Dark",
+   "released": "2026-06-16",
+   "highlights": "Dark Zone rework (Toxic PvE, Balanced, Classic rulesets, rotating maps); exotics Caduceus AR, Underboss SMG, Nurse's Kneepads; Ortiz: Reficere gear set; Edelweiss GPz brand set; 300+ PvP talent rebalance. Broken Rain incursion (free) added 11 Aug 2026 with Steel & Sons ACR exotic.",
+   "source_url": "https://metammo.com/division-2-guide/updates"
+  },
+  {
+   "label": "Y8S3",
+   "name": "Red Horizon",
+   "released": "2026-08-26",
+   "highlights": "The Cleaners in D.C.; Under Pressure modifier; Fafnir shotgun and Iron Will chest exotics; Ember Engine gear set; permanent PvE Toxic DZ and Blackout DZ. Sub-updates: Y8S3.1 (24 Sep, Red Moon Rising DZ event, Vertigo LMG and Sarru backpack), Y8S3.2 (13 Oct, Lichtenberg, Georgetown Dead Zone Classified Assignment), Y8S3.3 (3 Nov, crossplay on by default, clan limit 100, Echoes of Central Park DLC).",
+   "source_url": "https://metammo.com/division-2-guide/updates"
+  },
+  {
+   "label": "Y8S4",
+   "name": "Spearfall",
+   "released": "2026-11-26",
+   "highlights": "See current_state summary.",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  }
+ ],
+ "activities": [
+  {
+   "name": "Operation Dark Hours",
+   "kind": "raid",
+   "description": "First 8-player raid, Washington National Airport vs Black Tusk, launched May 2019; accessed via helicopter pilot at Base of Operations.",
+   "what_drops": "Exotic weapon plus gear sets, weekly lockout (launch-era info). Community links Eagle Bearer to raids, unconfirmed by Ubisoft.",
+   "source_url": "https://www.pcgamesn.com/the-division-2/the-division-2-raids"
+  },
+  {
+   "name": "Operation Iron Horse",
+   "kind": "raid",
+   "description": "Second 8-player raid, June 2020.",
+   "what_drops": "Regulus revolver exotic (per search summary); weekly rewards.",
+   "source_url": "https://www.pcgamesn.com/the-division-2/the-division-2-raids"
+  },
+  {
+   "name": "Escalation",
+   "kind": "mode",
+   "description": "Permanent harder tier introduced Y8S1, reworked in Spearfall (Directives Marked/Core Build/Collaboration, Player Rating); unlocks at level 40.",
+   "what_drops": "Tokens, Prototype caches, Exotic Components (+1 per tier from Tier 5 since Y8S2).",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  },
+  {
+   "name": "Prototype Gear / ProtoLab",
+   "kind": "mode",
+   "description": "Augments chosen directly using Prototype Cores in ProtoLab; Prototype Schematics (Spearfall).",
+   "what_drops": "Prototype Augments",
+   "source_url": "https://neonsect.com/the-division-2/returning-player-guide/"
+  },
+  {
+   "name": "Dark Zone (Toxic, Balanced, Classic, Blackout)",
+   "kind": "mode",
+   "description": "Four rulesets; Toxic and Blackout permanent PvE/PvP variants since Red Horizon.",
+   "what_drops": "PvP DZ special loot pool: Caduceus, Ortiz: Reficere, Nurse's Kneepads; Exotic Components at landmarks; Toxic DZ landmark chests may give contaminated cache (20%).",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Countdown",
+   "kind": "mode",
+   "description": "8-player PvE mode; vendor in the White House sells a cache after successful runs (community report); Countdown Surge event 8-17 Dec 2026.",
+   "what_drops": "Targeted loot (gear slot), exotic cache via vendor",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Summit",
+   "kind": "mode",
+   "description": "Weekly Summit project: 15 floors on Hard or Challenging.",
+   "what_drops": "Targeted loot; one exotic cache weekly",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Legendary Main Missions / Legendary Stronghold",
+   "kind": "mission",
+   "description": "Spearfall adds 4 Legendary Main Missions and Legendary global difficulty; weekly Legendary Mission project.",
+   "what_drops": "Weekly Legendary Mission: one exotic cache",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  },
+  {
+   "name": "SHD Requisition (weekly project)",
+   "kind": "vendor",
+   "description": "Weekly project by donating resources.",
+   "what_drops": "One exotic cache (guaranteed an exotic, not a specific one)",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Season Pass track",
+   "kind": "source",
+   "description": "Spearfall pass costs 1,000 Premium Credits; free track includes both new exotics (August AR, Forward Observer mask) and 2 Exotic Caches, premium adds 3 more.",
+   "what_drops": "Exotic caches, seasonal exotics",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  },
+  {
+   "name": "Retaliation / Kill Squads",
+   "kind": "mode",
+   "description": "Open-world activity; White Tusk Kill Squads added in Spearfall.",
+   "what_drops": "Exotic Blueprints (same as Black Tusk kill squads) for certain raid/DZ exotics",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Incursions (Paradise Lost, Broken Rain)",
+   "kind": "mission",
+   "description": "Paradise Lost drops Ouroboros and Prima Donna; Broken Rain (free, Aug 2026) drops Steel & Sons ACR.",
+   "what_drops": "Exotics as stated",
+   "source_url": "https://neonsect.com/the-division-2/division-2-exotic-farming-guide-2026/"
+  },
+  {
+   "name": "Echoes of Central Park (paid DLC)",
+   "kind": "mission",
+   "description": "Released 3 Nov 2026 (PlayStation, Xbox, PC). Set in the Upper West Side and Central Park (Lincoln Square to the Dakota District), a flashback story set the summer after Warlords of New York; solo or co-op. Companions: Brayleigh Callahan (Sniper), Elwood Franklin (Protector), Morse Feeney (Assault). Players below level 40 get a boost to start immediately. Pre-order bonus NY Purifier Mask; Deluxe Edition adds companion outfits and an exotic weapon skin. Price not stated in sources read.",
+   "what_drops": "Six skill variants from Guardian kills; Ratel exotic (5th Guardian kill in a Containment session); a new gear set (one guide calls it Apex Protocol, unconfirmed by other sources). Prototype Gear is normalized inside the DLC at launch.",
+   "source_url": "https://news.ubisoft.com/en-us/article/3UQdqDZmy274BVsIJrK2VX/the-division-2-echoes-of-central-park-coming-on-november-3"
+  },
+  {
+   "name": "Descent",
+   "kind": "mode",
+   "description": "Free roguelite mode (since Y5S1, 9 June 2023), solo or co-op. Start with 3 random low-quality weapons plus pistol; choose among 3 encounters, gain a perk after each; every 5th room is a high-value target fight completing the level, and each new level raises difficulty. Talents offered in offensive/utility/defensive categories; HVT kills give a core stat upgrade and a choice of 3 exotic talents. In-run currency buys ammo/upgrades; NSA Tech earned between runs upgrades starting kit and talent choices; Nemesis meter triggers a fight against an AI copy of your loadout, rewarding a keycard and upgrade materials.",
+   "what_drops": "No normal gear loot; in-run talents, NSA Tech, keycard and upgrade materials from Nemesis. Y5S3 sources say Vindicator exotic is Descent-linked but disagree on how it is obtained.",
+   "source_url": "https://pcgamesn.com/tom-clancys-the-division-2/year-5-descent-mode"
+  },
+  {
+   "name": "Manhunt",
+   "kind": "mode",
+   "description": "Seasonal story chase: eliminate a series of rogue targets before the Prime Target. Progress is per character. Y6S1 Manhunt 2.0: weekly Scouts, story advances weekly instead of monthly, Climax Missions get Master difficulty for teams of four.",
+   "what_drops": "Older seasons: Prime Target kill granted a permanent skill variant (Season 1 EMP Sticky Bomb, Season 2 Repair Trap, Season 3 Shrapnel Trap). Y6S3 Birdie's Quick Fix backpack is a Master Climax Mission reward. Current Manhunt drops not verified.",
+   "source_url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/72VfO2i8dx7NAhQ2DAHNJ5/year-6-the-division-2-the-road-ahead"
+  },
+  {
+   "name": "Battle for Brooklyn (DLC)",
+   "kind": "mission",
+   "description": "Released 27 May 2025 with Y7S1. Brooklyn Heights and Dumbo; 3 main missions, 4 replayable world missions, 2 story missions; Purple Flame corrosion weapon used by enemies.",
+   "what_drops": "Catalyst exotic mask (bonuses for dealing and receiving status effect damage); Smart Cover skill variants.",
+   "source_url": "https://news.ubisoft.com/en-us/article/2T6LXR7DhnOS3WM66oY1Kl/the-division-2-battle-for-brooklyn-dlc-coming-may-27"
+  }
+ ],
+ "new_skills": [
+  {
+   "skill": "Trap",
+   "variant": "Corrosive Trap",
+   "description": "New variant from Echoes of Central Park; sources give no mechanics (one says area denial/status effects). Dropped by a Guardian in The Hunt; requires DLC and level 40.",
+   "released": "2026-11-03",
+   "source_url": "https://lfcarry.com/division-2/echoes-of-central-park-skill-variants"
+  },
+  {
+   "skill": "Unknown (base skill not stated)",
+   "variant": "Gas Bomber",
+   "description": "New variant from Echoes of Central Park; mechanics and base skill not stated in sources read. 4 of the 6 new variants remain unnamed in sources read.",
+   "released": "2026-11-03",
+   "source_url": "https://lfcarry.com/division-2/echoes-of-central-park-skill-variants"
+  },
+  {
+   "skill": "Smart Cover",
+   "variant": "Precision Smart Cover",
+   "description": "Remake of the first Division's Smart Cover skill, added with Battle for Brooklyn.",
+   "released": "2025-05-27",
+   "source_url": "https://news.ubisoft.com/en-us/article/2T6LXR7DhnOS3WM66oY1Kl/the-division-2-battle-for-brooklyn-dlc-coming-may-27"
+  },
+  {
+   "skill": "Smart Cover",
+   "variant": "Fortified Smart Cover",
+   "description": "Second variant of the returning Smart Cover skill, added with Battle for Brooklyn.",
+   "released": "2025-05-27",
+   "source_url": "https://news.ubisoft.com/en-us/article/2T6LXR7DhnOS3WM66oY1Kl/the-division-2-battle-for-brooklyn-dlc-coming-may-27"
+  }
+ ]
+}

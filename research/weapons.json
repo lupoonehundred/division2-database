@@ -1,0 +1,572 @@
+{
+ "new_named_weapons": [
+  {
+   "weapon_type": "Assault Rifle",
+   "variant": "",
+   "name": "August",
+   "kind": "exotic",
+   "talent": "Convergent: 2 bullet hits to the body from this weapon build a stack. At 25 (10 in PvP) stacks, all stacks are consumed upon your next reload to grant +100% Accuracy and +150% (+25% in PvP) Headshot Damage for 10s (8s in PvP). While the bonuses are active, 4 bullet hits will build a stack instead.",
+   "exotic_mods": "Optics: +40% Headshot Damage; Magazine: +20 Rounds; Muzzle: +20% Accuracy; Underbarrel: +15% Crit Chance",
+   "source": "Spearfall Season Pass free track (premium track adds one extra copy)",
+   "released": "Y8S4 (Spearfall, 26 Nov 2026)",
+   "notes": "Base weapon not stated by sources.",
+   "source_url": "https://www.ubisoft.com/en-sg/game/the-division/news-updates/1wrUJ1HzY6BF8zzO4AMhJ3/spearfall-pts-patch-notes ; https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  },
+  {
+   "weapon_type": "Assault Rifle",
+   "variant": "Honey Badger",
+   "name": "The Ratel",
+   "kind": "exotic",
+   "talent": "Voracious: deals more amplified damage the more combined armor and health a target has lost; up to 80% max amplified damage and +60% reload speed at 4 stacks (keengamer summary, not verbatim).",
+   "exotic_mods": "Optic: +15% Critical Hit Chance; Magazine: +20 rounds; Underbarrel: +10% Weapon Handling",
+   "source": "Echoes of Central Park DLC: finish campaign, complete The Hunt (kill the five Guardians), then clear Containment killing all five Guardians in one session; first clear awards it on any difficulty. Extra copies reportedly from Assault Rifle targeted loot (single-source claim).",
+   "released": "Echoes of Central Park (3 Nov 2026) / Y8S3-S4",
+   "notes": "Described as high-end Honey Badger base (one source).",
+   "source_url": "https://www.keengamer.com/articles/guides/how-to-get-the-ratel-exotic-in-the-division-2-talent-mods-and-farming/"
+  },
+  {
+   "weapon_type": "Light Machine Gun",
+   "variant": "GR9",
+   "name": "Vertigo",
+   "kind": "exotic",
+   "talent": "Startling: Whenever this weapon makes an enemy Suppressed, the enemy is applied Disorient. Grants you and allies +30% Damage to Targets Out of Cover for 15s.",
+   "exotic_mods": "Optics: +15% Crit Chance; Magazine: +50 Rounds; Underbarrel: +15% Reload Speed; Muzzle: +10% Rate of Fire",
+   "source": "Red Moon Rising event PvE Dark Zone loot pool (24 Sep - 3 Nov 2026)",
+   "released": "TU Y8S3.1 (23 Sep 2026)",
+   "notes": "Ubisoft lists it as Exotic GR9; LMG type inferred from our DB base weapon table (HK GR9 = LMG).",
+   "source_url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3XY3PhLzRfbBPZ8cedURYO"
+  },
+  {
+   "weapon_type": "Shotgun",
+   "variant": "M870",
+   "name": "Fafnir",
+   "kind": "exotic",
+   "talent": "Dragon's Breath: incendiary shells, 40% chance to apply Burn; weapon damage increase equals 50% of your Status Effects bonus (summary, not verbatim).",
+   "exotic_mods": "+15% Critical Hit Chance optic; +5 Rounds magazine; +10% Weapon Handling underbarrel",
+   "source": "Red Horizon Season Pass free track (tier 69) or premium tier 1; joins general loot pool after season",
+   "released": "Y8S3 (Red Horizon, Aug 2026)",
+   "notes": "M870 base per one source (allthings.how); 75 RPM, 10 rounds.",
+   "source_url": "https://allthings.how/how-to-get-the-fafnir-exotic-shotgun-in-the-division-2-talents-and-attributes/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "ACR SS",
+   "name": "Steel & Sons ACR",
+   "kind": "exotic",
+   "talent": "Confirm & Execute: PvE up to 4 stacks lasting 10s; sustained body shots +4% Amplified Damage per stack, headshots consume stacks for +11% each; weak-point break +30% Amplified Damage for 5s; new target clears stacks (numbers from lfcarry, may have changed with patches).",
+   "exotic_mods": "+15% Critical Hit Chance (optic); +10 rounds magazine; +10% Weapon Handling; +10% Reload Speed (single-source)",
+   "source": "Broken Rain Incursion: final chest (Marguerite Steel, weekly per character) and boss drops (Iris Steel); also Revenant Bounty reward during Red Moon Unleashed; reconfigure blueprint via Inaya",
+   "released": "TU Y8S2.3 (Broken Rain, 11 Aug 2026)",
+   "notes": "Ubisoft calls it Exclusive Exotic ACR.",
+   "source_url": "https://lfcarry.com/guides/division-2-steel-and-sons-acr ; https://news.ubisoft.com/en-us/article/20x1vIjVZwX7f14yN12JaV/the-division-2-broken-rain-incursion-everything-you-need-to-know"
+  },
+  {
+   "weapon_type": "Marksman Rifle",
+   "variant": "SOCOM Mk20 SSR",
+   "name": "Prima Donna",
+   "kind": "exotic",
+   "talent": "You can look... but you can't touch: out of combat builds up to 10 stacks, each +12.5% Amplified Damage; one stack consumed to fully repair a single instance of incoming damage, a stack regenerates every 3s. PvP: max 5 stacks at 12% each, 8s regen.",
+   "exotic_mods": "",
+   "source": "Paradise Lost Incursion (Level 40): ~10% from final chest weekly, ~1% from each named boss (Wright, Martinez, Johnson); reconfigure blueprint via Inaya",
+   "released": "Paradise Lost incursion (~21 Jul 2026, Y8S2)",
+   "notes": "Built on Mk20 platform per allthings.how.",
+   "source_url": "https://allthings.how/how-to-get-the-prima-donna-exotic-marksman-rifle-in-the-division-2/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "Classic M1A",
+   "name": "Lichtenberg",
+   "kind": "named",
+   "talent": "Run and Gun: PvE moving builds 5 stacks/s up to 100; headshots grant 15 stacks and 20% Movement Speed for 5s; at max stacks next shot consumes stacks, deals 200% bonus damage and Shocks target for 2s. PvP: headshots 10 stacks, 10% MS for 3s; 70% bonus damage, Shock 1s.",
+   "exotic_mods": "",
+   "source": "Red Moon Unleashed event Gear Caches (7% regular, 1% Prototype), opened with Event Keys",
+   "released": "TU Y8S3.2 (Red Moon Unleashed, 15 Oct - 3 Nov 2026)",
+   "notes": "Event weapon, may be unavailable now.",
+   "source_url": "https://www.ubisoft.com/en-au/game/the-division/news-updates/7uzKuy4iB0MtOJfsXAr3TO/tuy8s32-red-moon-unleashed-creator-collaboration-escalation-updates-more"
+  },
+  {
+   "weapon_type": "Pistol",
+   "variant": "X-45",
+   "name": "Blackout",
+   "kind": "named",
+   "talent": "Perfect Technophobia: Deal 50% Amplified Damage to Skill Proxies and Mechanical Enemies.",
+   "exotic_mods": "",
+   "source": "Spearfall Season Pass free track (two named weapons on track; exact item-to-level not stated)",
+   "released": "Y8S4 (Spearfall, 26 Nov 2026)",
+   "notes": "Weapon type from our DB (X-45 = pistol).",
+   "source_url": "https://www.ubisoft.com/en-sg/game/the-division/news-updates/1wrUJ1HzY6BF8zzO4AMhJ3/spearfall-pts-patch-notes ; https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "1886",
+   "name": "Power Spike",
+   "kind": "named",
+   "talent": "Perfect Technophobia: Deal 50% Amplified Damage to Skill Proxies and Mechanical Enemies.",
+   "exotic_mods": "",
+   "source": "Spearfall Season Pass free track",
+   "released": "Y8S4 (Spearfall, 26 Nov 2026)",
+   "notes": "Weapon type from our DB (1886 = rifle).",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s4-spearfall-full-update-guide/ ; https://www.theclick.gg/?p=140241"
+  },
+  {
+   "weapon_type": "Light Machine Gun",
+   "variant": "Custom L86 A2",
+   "name": "Insult To Injury",
+   "kind": "named",
+   "talent": "Perfect Head Scratcher: +35% Amplified Damage to confused enemies; after 3 kills, the next enemy hit becomes confused.",
+   "exotic_mods": "",
+   "released": "Y8S2",
+   "source": "Open world; Y8S2 reward; Descent reward (Restored Cache)",
+   "notes": "Talent text paraphrased from a Japanese wiki; name spelled as on divgaming.",
+   "source_url": "https://gamerch.com/td2/970015 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "Urban MDR",
+   "name": "Brain Break",
+   "kind": "named",
+   "talent": "Perfect Head Scratcher: +35% Amplified Damage to confused enemies; after 3 kills, the next enemy hit becomes confused.",
+   "exotic_mods": "",
+   "released": "Y8S2",
+   "source": "Open world; Y8S2 reward; Descent reward (Restored Cache)",
+   "notes": "Class listed as Rifle by divgaming and gamerch; one other site calls it a marksman rifle.",
+   "source_url": "https://gamerch.com/td2/970018 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "UIC15 MOD2",
+   "name": "The Claw",
+   "kind": "named",
+   "talent": "Perfect Precision Strike: kills at 20m+ build stacks (max 2); hitting a target within 20m spends them for +35% Amplified Damage for 5s.",
+   "exotic_mods": "",
+   "released": "Y8S2",
+   "source": "Conspiracy Zone Hideout classified mission boss drop",
+   "notes": "",
+   "source_url": "https://gamerch.com/td2/970018 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Submachine Gun",
+   "variant": "Police T821",
+   "name": "Old Glory",
+   "kind": "named",
+   "talent": "Perfect Close & Personal: killing a target within 7m grants +38% Weapon Damage for 10s.",
+   "exotic_mods": "",
+   "released": "Y8S2.2",
+   "source": "McMillan Reservoir Assault classified mission boss drop",
+   "notes": "",
+   "source_url": "https://gamerch.com/td2/970020 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Pistol",
+   "variant": "D50",
+   "name": "Rabid D50",
+   "kind": "named",
+   "talent": "Foam at the Mouth: after a headshot kill, the next hit applies Trap; +25% damage to trapped enemies.",
+   "exotic_mods": "",
+   "released": "Y8S2.2",
+   "source": "Dust Storm event reward; stretch goal event reward; Houndman bounty; Hoarder Loot Goblin; also in Red Moon Unleashed Gear Cache seasonal named pool",
+   "notes": "Only one talent tier listed by sources.",
+   "source_url": "https://gamerch.com/td2/970017 ; https://divgaming.com/division-2/tools/named-items/ ; https://www.keengamer.com/articles/guides/the-division-2-red-moon-unleashed-guide-event-keys-bosses-and-rewards/"
+  },
+  {
+   "weapon_type": "Shotgun",
+   "variant": "ACS-12",
+   "name": "Stack Broker",
+   "kind": "named",
+   "talent": "Starts with Sledgehammer talent; no perfect talent listed.",
+   "exotic_mods": "",
+   "released": "Y7S2.3",
+   "source": "Veteran reward login bonus (limited period); stretch goal / special event reward; Red Moon Unleashed Gear Cache special named pool (20% pool)",
+   "notes": "Stats differ from ACS-12 (-20% base damage, +20% RPM per gamerch). divgaming lists base as AA12.",
+   "source_url": "https://gamerch.com/td2/970019 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Rifle",
+   "variant": "Lightweight M4",
+   "name": "Teapot",
+   "kind": "named",
+   "talent": "Perfect Boiling Point: the first 48% of the magazine has -100% Critical Hit Chance, then 100%.",
+   "exotic_mods": "",
+   "released": "Y8S3",
+   "source": "Open world; crafting (Restored Cache); Y8S3 season pass free track (Lv12 reward per gamerch)",
+   "notes": "Base weapon not stated by keengamer; taken from gamerch.",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s3-red-horizon-full-update-guide/ ; https://gamerch.com/td2/970018"
+  },
+  {
+   "weapon_type": "Assault Rifle",
+   "variant": "Tactical Mk16",
+   "name": "Steamer",
+   "kind": "named",
+   "talent": "Perfect Boiling Point: the first 48% of the magazine has -100% Critical Hit Chance, then 100%.",
+   "exotic_mods": "",
+   "released": "Y8S3",
+   "source": "Open world; crafting (Restored Cache); Y8S3 season cache (Lv52 reward per gamerch)",
+   "notes": "Base weapon conflicts across sources (gamerch Tactical Mk16, namu wiki ACR-E); keengamer does not state it.",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s3-red-horizon-full-update-guide/ ; https://gamerch.com/td2/970014"
+  },
+  {
+   "weapon_type": "Shotgun",
+   "variant": "SASG-12",
+   "name": "Inconspicuous",
+   "kind": "named",
+   "talent": "Perfect Preservation: kills restore armor over 5s, with extra restoration on headshot kills.",
+   "exotic_mods": "",
+   "released": "Y8S3 (renamed Y8S3.1)",
+   "source": "Targeted loot; vendor; Prometheus Terminal; Prototype Cache; Viewpoint Museum clear reward and boss drops (per gamerch)",
+   "notes": "Appeared first as \"Named SASG-12\" in Y8S3.0.",
+   "source_url": "https://gamerch.com/td2/970019 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Marksman Rifle",
+   "variant": "SRS A1",
+   "name": "Incendia",
+   "kind": "named",
+   "talent": "Perfect Lucky Shot: +30% magazine capacity; missed shots fired from cover return to the magazine.",
+   "exotic_mods": "",
+   "released": "Y8S3",
+   "source": "District Mall Inferno classified mission reward / boss drop",
+   "notes": "English name from divgaming; gamerch lists it only in katakana.",
+   "source_url": "https://gamerch.com/td2/970016 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Pistol",
+   "variant": "Officer M9 A1",
+   "name": "The Crooked Strap",
+   "kind": "named",
+   "talent": "Perfect Flatline: +20% Weapon Damage to Pulsed enemies; after 3 kills, the next enemy hit becomes Pulsed.",
+   "exotic_mods": "",
+   "released": "Y8S3.2",
+   "source": "Georgetown Dead Zone classified mission boss drop",
+   "notes": "",
+   "source_url": "https://gamerch.com/td2/970017 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Assault Rifle",
+   "variant": "Mk16",
+   "name": "Malinois",
+   "kind": "named",
+   "talent": "Perfect Ranger: +2% Weapon Damage for every 3m to the target.",
+   "exotic_mods": "",
+   "released": "Y8S3.3 (Shepherd event, 17-26 Nov 2026)",
+   "source": "Project: Shepherd event, final project (stage 6) reward",
+   "notes": "gamerch spells the name Marino; divgaming and another guide say Malinois. Sub-attribute fixed to damage outside cover.",
+   "source_url": "https://gamerch.com/td2/970014 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "weapon_type": "Submachine Gun",
+   "variant": "MP5A2",
+   "name": "Clockwork",
+   "kind": "named",
+   "talent": "Open talent slot (recalibratable); fires 3-round bursts with higher damage and optimal range than the base MP5A2.",
+   "exotic_mods": "",
+   "released": "Y8S3.3 (Echoes of Central Park, 3 Nov 2026)",
+   "source": "Echoes of Central Park: collect all 6 Guardian Cards on your own map instance, then open the gate near the west entrance",
+   "notes": "",
+   "source_url": "https://lfcarry.com/guides/division-2-clockwork-smg ; https://gamerch.com/td2/970020"
+  },
+  {
+   "weapon_type": "Marksman Rifle",
+   "variant": "DSR-1",
+   "name": "Adrestia",
+   "kind": "named",
+   "talent": "",
+   "exotic_mods": "",
+   "released": "",
+   "source": "Tidal Basin weapon crate (unlocks Nemesis quest); deconstructing it gives the first Nemesis part",
+   "notes": "Older (Year 1-2) item missing from DB; no talent read.",
+   "source_url": "https://divgaming.com/division-2/tools/named-items/ ; https://gamesradar.com/division-2-nemesis-exotic-sniper-how-to-get-guide"
+  }
+ ],
+ "fixes": [
+  {
+   "name": "Caduceus (PTS)",
+   "source": "Y8S2 Into the Dark Season Pass reward track, level 69 (guaranteed, leaves track when next season starts)",
+   "talent": "",
+   "released": "Y8S2",
+   "source_url": "https://keengamer.com/articles/guides/how-to-get-the-caduceus-exotic-assault-rifle-in-the-division-2-y8s2/"
+  },
+  {
+   "name": "Underboss (PTS)",
+   "source": "Y8S2 Zodiac Climax mission after the season's three HVTs; guaranteed on first Master clear, chance on lower difficulties",
+   "talent": "",
+   "released": "Y8S2",
+   "source_url": "https://allthings.how/how-to-get-the-underboss-exotic-in-the-division-2-y8s2-climax-mission/"
+  },
+  {
+   "name": "Whiplash",
+   "source": "Pentagon Climax mission on Master (unlocked after Scout 3/6/9 HVTs of Rise Up manhunts); first Master clear guaranteed, later clears can drop on any difficulty",
+   "talent": "",
+   "released": "Y8S1",
+   "source_url": "https://www.keengamer.com/articles/guides/all-new-exotics-in-the-division-2-y8s1-rise-up-and-how-to-get-them/"
+  },
+  {
+   "name": "Big Alejandro",
+   "source": "Broken Rain event pass free-track exotic loadout reward (per Ubisoft Broken Rain article)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://news.ubisoft.com/en-us/article/20x1vIjVZwX7f14yN12JaV/the-division-2-broken-rain-incursion-everything-you-need-to-know"
+  },
+  {
+   "name": "Agitator",
+   "source": "",
+   "talent": "",
+   "released": "Y8S1",
+   "source_url": "https://www.keengamer.com/articles/guides/all-new-exotics-in-the-division-2-y8s1-rise-up-and-how-to-get-them/"
+  },
+  {
+   "name": "Pakhan",
+   "source": "",
+   "talent": "",
+   "released": "Y7S1",
+   "source_url": "https://mp1st.com/title-updates-and-patches/the-division-2-update-2-06-brings-y7s1-battle-for-brooklyn"
+  },
+  {
+   "name": "Shroud",
+   "source": "",
+   "talent": "",
+   "released": "Y7S2",
+   "source_url": "https://www.sportskeeda.com/mmo/all-new-exotic-weapons-armor-the-division-2-y7s2"
+  },
+  {
+   "name": "Tempest",
+   "source": "",
+   "talent": "",
+   "released": "Y7S2",
+   "source_url": "https://www.sportskeeda.com/mmo/all-new-exotic-weapons-armor-the-division-2-y7s2"
+  },
+  {
+   "name": "The Sheriff",
+   "source": "Manhunt: General Anderson climax mission (United Ironworks): chance on lower difficulties, guaranteed on first Master clear per character",
+   "talent": "Authentico (as transliterated): +35% Weapon Damage, +100% hit chance, no damage falloff; base Super 90",
+   "released": "Y7S3.3",
+   "source_url": "https://gamerch.com/td2/918887"
+  },
+  {
+   "name": "Caretaker",
+   "source": "Stretch goal events (end of season); Red Moon Unleashed Gear Cache special named pool; personal reward track at 100 keys",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://www.keengamer.com/articles/guides/the-division-2-red-moon-unleashed-guide-event-keys-bosses-and-rewards/"
+  },
+  {
+   "name": "First Sight",
+   "source": "Valentine event 2025 day 6 reward; drops from hordes afterwards; Red Moon Unleashed Gear Cache seasonal pool",
+   "talent": "",
+   "released": "2025",
+   "source_url": "https://gamerch.com/td2/970014 ; https://www.keengamer.com/articles/guides/the-division-2-red-moon-unleashed-guide-event-keys-bosses-and-rewards/"
+  },
+  {
+   "name": "First Bloom",
+   "source": "Sakurai event 2026 reward; drops from hordes afterwards; Red Moon Unleashed Gear Cache seasonal pool",
+   "talent": "Perfect Blossom Harvest: +3.3% Amplified Damage per 10% of the enemy's remaining armor and health",
+   "released": "2026",
+   "source_url": "https://gamerch.com/td2/970014 ; https://www.keengamer.com/articles/guides/the-division-2-red-moon-unleashed-guide-event-keys-bosses-and-rewards/"
+  },
+  {
+   "name": "Manic",
+   "source": "Dark Zone exclusive; Descent reward (Restored Cache)",
+   "talent": "Perfect Overflowing: every 2 reloads from empty, +100% base magazine capacity",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014"
+  },
+  {
+   "name": "The Drill",
+   "source": "Open world; Year 6 Season 2 reward; Descent reward (Restored Cache)",
+   "talent": "Perfect Precision Strike: kills beyond 20m stack (max 2); hitting an enemy within 20m spends them for +35% Amplified Damage for 5s",
+   "released": "Y6S2",
+   "source_url": "https://gamerch.com/td2/970014"
+  },
+  {
+   "name": "Invisible Hand",
+   "source": "Open world, Dark Zone; Descent reward (Restored Cache); mission drop boost at Jefferson Plaza (older, 2.0-era sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Goalie",
+   "source": "Season cache; open world",
+   "talent": "Perfect Pressure Point: +20% Weapon Damage to enemies with status effects (gamerch spells it Gowry)",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "name": "Born Great",
+   "source": "Open world; Year 5 Season 2 level 80 reward; mission drop boost at Coney Island Amusement Park (older sourcing doc)",
+   "talent": "",
+   "released": "Y5S2",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Burn Out",
+   "source": "Open world, Dark Zone; Descent reward (Restored Cache); mission drop boost at Coney Island Amusement Park (older sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Pyromaniac",
+   "source": "Open world, Dark Zone; Descent reward; mission drop boost at Camp White Oak (older sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Glory Daze",
+   "source": "Open world, Dark Zone; Descent reward; mission drop boost at Jefferson Plaza (older sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Mechanical Animal",
+   "source": "Open world, Dark Zone; Descent reward; mission drop boost at Camp White Oak (older sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Test Subject",
+   "source": "Open world, Dark Zone; Descent reward; mission drop boost at Jefferson Plaza (older sourcing doc)",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Shield Splinterer",
+   "source": "White House Ivory key chest (then Cassie Mendoza shop); also Red Moon Unleashed Gear Cache special pool",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Huntsman",
+   "source": "Brooklyn Bridge hunter: Ash key chest, then Cassie Mendoza shop; also Red Moon Unleashed Gear Cache special pool",
+   "talent": "Perfect Frenzy: reloading from empty, every 8 rounds gives +3% fire rate and +3% damage for 9s",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  },
+  {
+   "name": "Savage Wolverine",
+   "source": "Craftable after completing Firewall field research",
+   "talent": "",
+   "released": "",
+   "source_url": "https://gamerch.com/td2/970014 ; https://docs.google.com/document/d/1mRaAjLtKGDNcOgRkCt_LB2AtzSkU0qbCEFSg8fMnmEM/mobilebasic"
+  }
+ ],
+ "new_weapon_talents": [
+  {
+   "scope": "",
+   "name": "Technophobia",
+   "perfect_name": "Perfect Technophobia",
+   "description": "Deal 30% Amplified Damage to Skill Proxies and Mechanical Enemies. (Perfect: 50%.)",
+   "mult_group": "",
+   "source_url": "https://www.ubisoft.com/en-sg/game/the-division/news-updates/1wrUJ1HzY6BF8zzO4AMhJ3/spearfall-pts-patch-notes"
+  },
+  {
+   "scope": "",
+   "name": "Run and Gun",
+   "perfect_name": "",
+   "description": "Named talent on Lichtenberg: moving builds stacks (5/s, max 100); headshots grant 15 stacks and 20% Movement Speed for 5s; at max stacks the next shot deals 200% bonus damage and Shocks for 2s (PvP values differ).",
+   "mult_group": "",
+   "source_url": "https://www.ubisoft.com/en-au/game/the-division/news-updates/7uzKuy4iB0MtOJfsXAr3TO/tuy8s32-red-moon-unleashed-creator-collaboration-escalation-updates-more"
+  },
+  {
+   "scope": "",
+   "name": "Boiling Point",
+   "perfect_name": "Perfect Boiling Point",
+   "description": "The first 53% of the magazine has -100% Critical Hit Chance, the rest 100%. (Perfect: first 48%.)",
+   "mult_group": "",
+   "source_url": "https://www.keengamer.com/articles/guides/the-division-2-y8s3-red-horizon-full-update-guide/"
+  },
+  {
+   "scope": "",
+   "name": "Blossom Harvest",
+   "perfect_name": "Perfect Blossom Harvest",
+   "description": "Named talent on First Bloom: +3.3% Amplified Damage per 10% of the enemy's remaining armor and health (perfect value).",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970014"
+  },
+  {
+   "scope": "",
+   "name": "Foam at the Mouth",
+   "perfect_name": "",
+   "description": "Named talent on Rabid D50: after a headshot kill, the next hit applies Trap; +25% damage to trapped enemies.",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970017"
+  },
+  {
+   "scope": "",
+   "name": "Allegro",
+   "perfect_name": "Perfect Allegro",
+   "description": "+15% Rate of Fire (perfect value).",
+   "mult_group": "",
+   "source_url": "https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "scope": "",
+   "name": "Optimized",
+   "perfect_name": "Perfect Optimized",
+   "description": "+40% Weapon Handling (perfect value).",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970015"
+  },
+  {
+   "scope": "",
+   "name": "Jazz Hands",
+   "perfect_name": "Perfect Jazz Hands",
+   "description": "Increased reload speed (+50% per divgaming, perfect value).",
+   "mult_group": "",
+   "source_url": "https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "scope": "",
+   "name": "Extra",
+   "perfect_name": "Perfect Extra",
+   "description": "+50% magazine size (perfect value).",
+   "mult_group": "",
+   "source_url": "https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "scope": "",
+   "name": "Distance",
+   "perfect_name": "Perfect Distance",
+   "description": "+100% Optimal Range (perfect value).",
+   "mult_group": "",
+   "source_url": "https://divgaming.com/division-2/tools/named-items/"
+  },
+  {
+   "scope": "",
+   "name": "Accurate",
+   "perfect_name": "Perfect Accurate",
+   "description": "+80% Accuracy (perfect value).",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970014"
+  },
+  {
+   "scope": "",
+   "name": "Refreshing",
+   "perfect_name": "",
+   "description": "Named talent on Cooler: hitting allies builds stacks (max 5) that decay every 2s; allies with stacks gain +50% Status Effect Resistance.",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970018"
+  },
+  {
+   "scope": "",
+   "name": "Hidden Rock",
+   "perfect_name": "",
+   "description": "Named talent on The Sleigher: headshots apply Confuse (20s cooldown).",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970020"
+  },
+  {
+   "scope": "",
+   "name": "Swift",
+   "perfect_name": "",
+   "description": "Named talent on The Stinger: moving between cover grants +20% Weapon Damage.",
+   "mult_group": "",
+   "source_url": "https://gamerch.com/td2/970015"
+  }
+ ],
+ "new_base_weapons": []
+}

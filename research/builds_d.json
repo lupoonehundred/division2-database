@@ -1,0 +1,2836 @@
+[
+ {
+  "file": "3.05-A EP Fire Eclipse Surv.jpg",
+  "specialization": "Survivalist",
+  "gear_sets_brands": [
+   {
+    "name": "Eclipse Protocol",
+    "pieces": 4
+   },
+   {
+    "name": "Electrique",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "Vile",
+    "named_or_exotic": "Vile",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+10.0% Hazard Protection",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lefty",
+    "talent_or_notes": "Perfect Sledgehammer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Scorpio",
+    "talent_or_notes": "Septic Shock"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Perpetuation"
+   }
+  ],
+  "weapon_talents": [
+   "Perfect Sledgehammer",
+   "Septic Shock",
+   "Perpetuation"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Symptom Aggravator"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Proliferation"
+   },
+   {
+    "slot": "",
+    "name": "Toxic Delivery"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Stinger"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Firestarter"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "",
+   "crit_hit_chance": "",
+   "crit_hit_damage": "",
+   "headshot_damage": "",
+   "armor": "",
+   "skill_tier": "+1.0 on pieces"
+  },
+  "notes": "Overlays: Vile (mask), Survivalist, Firewall (exotic/backpack-slot label near weapons), Gunner; SHD 37213; Stinger Hive 744,585 dmg, Firestarter Chem Launcher 672,913 dmg; cards: Snow Machine (knee pads), Quickstep, In Sync shotgun, Capacitor; skill list includes Jammer Pulse, EMP Sticky Bomb, Shock Trap, Blinder Firefly, Banshee Pulse"
+ },
+ {
+  "file": "3.05-B EP Fire Eclipse Glass.jpg",
+  "specialization": "Survivalist",
+  "gear_sets_brands": [
+   {
+    "name": "Eclipse Protocol",
+    "pieces": 4
+   },
+   {
+    "name": "Electrique",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "Vile",
+    "named_or_exotic": "Vile",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+10.0% Hazard Protection",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+12.0% Skill Haste",
+     "+10.0% Status Effects",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Status Effects"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "",
+    "talent_or_notes": "Perfect Sledgehammer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Scorpio",
+    "talent_or_notes": "Septic Shock"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Future Perfect"
+   }
+  ],
+  "weapon_talents": [
+   "Perfect Sledgehammer",
+   "Septic Shock",
+   "Future Perfect"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Symptom Aggravator"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Glass Cannon"
+   },
+   {
+    "slot": "",
+    "name": "Toxic Delivery"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Stinger"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Firestarter"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "",
+   "crit_hit_chance": "",
+   "crit_hit_damage": "",
+   "headshot_damage": "",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlays: Vile, Survivalist, Firewall, Gunner; SHD 37213; Stinger Hive 744,585 dmg; Firestarter Chem Launcher 672,913 dmg; small cards of mask/gloves, Snow Machine, Quickstep, In Sync, Capacitor"
+ },
+ {
+  "file": "3.06-A RF TurretDrone.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Refactor",
+    "pieces": 3
+   },
+   {
+    "name": "Hana-U Corporation",
+    "pieces": 1
+   },
+   {
+    "name": "Wyvern Wear",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Skill Damage",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Force Multiplier",
+    "named_or_exotic": "Force Multiplier",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Skill Damage",
+     "+12.0% Skill Haste",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Impetus",
+    "named_or_exotic": "Impetus",
+    "attributes": [
+     "+12.0% Skill Haste",
+     "+10.0% Skill Damage",
+     "+12.0% Skill Haste"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Skill Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Skill Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1.0 Skill Tier",
+     "+10.0% Skill Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Capacitor",
+    "talent_or_notes": "Capacitance"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Harmony",
+    "talent_or_notes": "2xCHC 0xCHD LLP; Perfectly In Sync"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Future Perfect"
+   }
+  ],
+  "weapon_talents": [
+   "Capacitance",
+   "Perfectly In Sync",
+   "Future Perfect"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Combined Arms"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Perfect Kinetic Momentum"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Assault Turret",
+    "variant": ""
+   },
+   {
+    "name": "Striker Drone",
+    "variant": ""
+   }
+  ],
+  "stats": {
+   "weapon_damage": "",
+   "crit_hit_chance": "",
+   "crit_hit_damage": "",
+   "headshot_damage": "",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 37213; Assault Turret damage 144,179, Striker Drone damage 90,112; Tier 6 +30% damage each; Capacitor numbers 269,389 / 391,837 / 163,265 / 285,715; 340,017 and 212,511 skill totals"
+ },
+ {
+  "file": "3.07-A SB TurDro.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   },
+   {
+    "name": "Providence Defense",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Memento",
+    "named_or_exotic": "Memento",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+170,000 Armor",
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "The Sacrifice",
+    "named_or_exotic": "The Sacrifice",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Capacitor",
+    "talent_or_notes": "Capacitance"
+   },
+   {
+    "slot": "Secondary",
+    "name": "",
+    "talent_or_notes": "2xCHC 0xCHD; In Sync"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Future Perfect"
+   }
+  ],
+  "weapon_talents": [
+   "Capacitance",
+   "In Sync",
+   "Future Perfect"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Glass Cannon"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Kill Confirmed"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Assault Turret",
+    "variant": ""
+   },
+   {
+    "name": "Striker Drone",
+    "variant": ""
+   }
+  ],
+  "stats": {
+   "weapon_damage": "141,163",
+   "crit_hit_chance": "55.0%",
+   "crit_hit_damage": "113.0%",
+   "headshot_damage": "88.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Memento; SHD 34928; PvP weapon damage 50,765; Armor damage 12.0%; Health damage 0.0%; Range 31; Expertise +30% Weapon Damage; All Weapons Damage Bonus 115%; AR Damage Bonus 30%; Assault Turret dmg 101,534; Striker Drone dmg 63,459; 184,793.0 and 118,004.4 totals; Capacitor 891,881 / 1,260,358"
+ },
+ {
+  "file": "3.08-A SB Combat Medic BTSU_Obli.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   },
+   {
+    "name": "Unit Alloys",
+    "pieces": 1
+   },
+   {
+    "name": "BTSU Datagloves",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Equalizer",
+    "named_or_exotic": "Equalizer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "BTSU Datagloves",
+    "named_or_exotic": "BTSU Datagloves",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Skill Haste",
+     "+20.0% Repair Skills"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Capacitor",
+    "talent_or_notes": "Capacitance"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Mechanical Animal",
+    "talent_or_notes": "2xCHC 1xCHD; Future Perfect"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Capacitance",
+   "Future Perfect",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Obliterate"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Risk Management"
+   },
+   {
+    "slot": "",
+    "name": "Transference Overclock"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Restorer"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Reinforcer"
+   },
+   {
+    "name": "Smart Cover",
+    "variant": "Precision"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "132,521",
+   "crit_hit_chance": "55.0%",
+   "crit_hit_damage": "113.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 37222; PvP 47,657; Armor dmg 12%; Health dmg 0%; Range 31; Expertise +30% Weapon Damage; All Weapons Damage Bonus 100%; AR bonus 30%; cards: The Sacrifice (Perfect Glass Cannon), Ferocious Calm (Perfect Overwatch); Restorer Hive healing 174,699; Capacitor 819,313 / 1,107,804. Talent list label 'Perfect Obliterate' orange"
+ },
+ {
+  "file": "3.08-B SB Combat Medic BTSU_Overwatch.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   },
+   {
+    "name": "Fenris Group AB",
+    "pieces": 1
+   },
+   {
+    "name": "BTSU Datagloves",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage",
+     "+20.0% Repair Skills"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Critical Hit Damage",
+     "+20.0% Repair Skills"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Ferocious Calm",
+    "named_or_exotic": "Ferocious Calm",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "BTSU Datagloves",
+    "named_or_exotic": "BTSU Datagloves",
+    "attributes": [
+     "+1 Skill Tier",
+     "+12.0% Skill Haste",
+     "+20.0% Repair Skills"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Capacitor",
+    "talent_or_notes": "Capacitance"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Mechanical Animal",
+    "talent_or_notes": "2xCHC 1xCHD; Future Perfection"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Capacitance",
+   "Future Perfection",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Overwatch"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Risk Management"
+   },
+   {
+    "slot": "",
+    "name": "Transference Overclock"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Restorer"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Reinforcer"
+   },
+   {
+    "name": "Smart Cover",
+    "variant": "Precision"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "132,521",
+   "crit_hit_chance": "49.0%",
+   "crit_hit_damage": "101.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 37222; PvP 38,333; Expertise +30% Weapon Damage; All Weapons Damage Bonus 100%; AR bonus 42%; cards: The Sacrifice (Perfect Glass Cannon), Equalizer (Perfect Obliterate); Restorer Hive healing 228,452; Capacitor 747,888 / 1,026,952"
+ },
+ {
+  "file": "3.09-A EP Red Eclipse.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Eclipse Protocol",
+    "pieces": 4
+   },
+   {
+    "name": "Unit Alloys",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "The Catalyst",
+    "named_or_exotic": "The Catalyst",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Hazard Protection",
+     "+10.0% Status Effects",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Equalizer",
+    "named_or_exotic": "Equalizer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Iron Lung",
+    "talent_or_notes": "Ardent; +9.5% Critical Hit Chance"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Lefty",
+    "talent_or_notes": "2xCHC 0xCHD ROF; Perfect Sledgehammer"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Ardent",
+   "Perfect Sledgehammer",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Symptom Aggravator"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Obliterate"
+   },
+   {
+    "slot": "",
+    "name": "Chemical Agent"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Sticky Bomb",
+    "variant": "Burn"
+   },
+   {
+    "name": "Sticky Bomb",
+    "variant": "EMP"
+   },
+   {
+    "name": "Firefly",
+    "variant": "Blinder"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Firestarter"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "133,089",
+   "crit_hit_chance": "58.5%",
+   "crit_hit_damage": "135.0%",
+   "headshot_damage": "85.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay 'The Catalyst'; SHD 37112; PvP 44,318; Armor dmg 0%; Health dmg 0%; Range 35; Expertise +30% Weapon Damage; All Weapons Damage Bonus 130%; LMG bonus 30%; card Coyote's Mask; Iron Lung 654,555 / 891,310"
+ },
+ {
+  "file": "3.10-A UI Red OverD.jpg",
+  "specialization": "Gunner",
+  "gear_sets_brands": [
+   {
+    "name": "Umbra Initiative",
+    "pieces": 4
+   },
+   {
+    "name": "Česká Výroba s.r.o.",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "Overdogs",
+    "named_or_exotic": "Overdogs",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lexington",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Killer",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "Backpack",
+    "name": "From the Shadows"
+   },
+   {
+    "slot": "",
+    "name": "Weakest Link"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Reviver"
+   },
+   {
+    "name": "Pulse",
+    "variant": "Scanner"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Crusader"
+   },
+   {
+    "name": "Chem Launcher",
+    "variant": "Riot Foam"
+   },
+   {
+    "name": "Decoy",
+    "variant": "Holographic"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "126,619",
+   "crit_hit_chance": "60.0%",
+   "crit_hit_damage": "153.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlays: Gunner, Survivalist, Demolitionist, Sharpshooter, Overdogs; SHD 37106; PvP 50,596; Armor dmg 0%; Health dmg 21%; Range 31; Expertise +30% WD; All Weapons Damage Bonus 130%; AR bonus 30%; Perks: Killer, Measured, Streamline, Ranger, Fast Hands, Preservation, Future Perfect; cards: Tinkerer, Exodus Gloves, Centurion's Scabbard, Coyote's Mask; Lexington 1,213,206 / 1,418,602"
+ },
+ {
+  "file": "3.11-A BP P.glass_OverD.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Breaking Point",
+    "pieces": 4
+   },
+   {
+    "name": "Providence Defense",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "The Sacrifice",
+    "named_or_exotic": "The Sacrifice",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "Overdogs",
+    "named_or_exotic": "Overdogs",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Vindicator",
+    "talent_or_notes": "Ortiz Assault Interface"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Ortiz Assault Interface",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Glass Cannon"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Point of Honor"
+   },
+   {
+    "slot": "",
+    "name": "Weakest Link"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "267,857",
+   "crit_hit_chance": "60.0%",
+   "crit_hit_damage": "139.0%",
+   "headshot_damage": "158.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Overdogs; SHD 37276; PvP 71,357; Armor dmg 0%; Health dmg 0%; Range 45; Expertise +30% WD; All Weapons Damage Bonus 130%; Rifle Damage Bonus 60%; skill labels unreadable; ACR SS 1,538,654 / 2,325,408; totals 3,973,965 / 6,005,960"
+ },
+ {
+  "file": "3.12-A HE HH Pistol.jpg",
+  "specialization": "Sharpshooter",
+  "gear_sets_brands": [
+   {
+    "name": "Douglas & Harding",
+    "pieces": 1
+   },
+   {
+    "name": "Imminence Armaments",
+    "pieces": 2
+   },
+   {
+    "name": "Walker, Harris & Co.",
+    "pieces": 1
+   },
+   {
+    "name": "Dodge City Gunslinger's Holster",
+    "pieces": 1
+   },
+   {
+    "name": "Overlord Armaments",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "Punch Drunk",
+    "named_or_exotic": "Punch Drunk",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+20.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Chainkiller",
+    "named_or_exotic": "Chainkiller",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "Dodge City Gunslinger's Holster",
+    "named_or_exotic": "Dodge City Gunslinger's Holster",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "Fox's Prayer",
+    "named_or_exotic": "Fox's Prayer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+8% DMG to target out of cover",
+     "+10.0% Headshot Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "",
+    "talent_or_notes": "2xHSD 1xRLD; Brazen"
+   },
+   {
+    "slot": "Secondary",
+    "name": "The White Death",
+    "talent_or_notes": "1xWD 1xHSD 1xStab; Ranger"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Regulus",
+    "talent_or_notes": "Regicide; +10% DMG to target out of cover"
+   }
+  ],
+  "weapon_talents": [
+   "Brazen",
+   "Ranger",
+   "Regicide"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Perfect Headhunter"
+   },
+   {
+    "slot": "",
+    "name": "Quick Draw"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "970,327",
+   "crit_hit_chance": "10.0%",
+   "crit_hit_damage": "45.0%",
+   "headshot_damage": "220.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlays: Firewall, Sharpshooter, Technician; SHD 37213; PvP 323,118; Armor dmg 0%; Health dmg 0%; Range 16; Expertise +30% WD; All Weapons Damage Bonus 142%; Pistol Damage Bonus 102%; Regulus 4579944/11449860/19741306; The Harvest 4361834/10904586/18154634; cards Regulus 17893742, The Harvest 17041592, Memento, Dodge City Gunslinger's Holster; skills not legible (Q and E icons)"
+ },
+ {
+  "file": "3.13-A HF SMG P.Obli_Vigi.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Hunter's Fury",
+    "pieces": 5
+   },
+   {
+    "name": "Sokolov Concern",
+    "pieces": 1
+   },
+   {
+    "name": "Unit Alloys",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Equalizer",
+    "named_or_exotic": "Equalizer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Tactical Vector SBR 9mm",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "",
+    "talent_or_notes": "3xCHC 0xCHD; Unwavering"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Unwavering",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Perfect Obliterate"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "104,099",
+   "crit_hit_chance": "58%",
+   "crit_hit_damage": "153%",
+   "headshot_damage": "70.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 37106; PvP 34,664; Armor dmg 0%; Health dmg 0%; Range 15; Expertise +30% WD; All Weapons Damage Bonus 100%; SMG Damage Bonus 57%; cards: Scorpio, Ouroboros, The Chatterbox, Dark Winter, Memento; Tactical Vector SBR 949,526 / 1,155,306. Crit chance/damage numbers partly overlapped"
+ },
+ {
+  "file": "3.13-B HF Shotgun Inti_Adren.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Hunter's Fury",
+    "pieces": 4
+   },
+   {
+    "name": "Česká Výroba s.r.o.",
+    "pieces": 2
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Sheriff",
+    "talent_or_notes": "+10% DMG to target out of cover; Autentico"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Tsunami",
+    "talent_or_notes": "2xCHC 0xCHD; Perfect Pummel"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Autentico",
+   "Perfect Pummel",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Adrenaline Rush"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Intimidate"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "1,416,048",
+   "crit_hit_chance": "57.0%",
+   "crit_hit_damage": "129.0%",
+   "headshot_damage": "65.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 37520; PvP 330,080; Armor dmg 12.0%; Health dmg 0.0%; Range 100; Expertise +30% WD; All Weapons Damage Bonus 100%; Shotgun Damage Bonus 69%; cards: Memento, Bloodsucker backpack, Killer, Like Glue; Sheriff 1,572,240 / 882,374"
+ },
+ {
+  "file": "3.14-A SB TechTank Obli.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   },
+   {
+    "name": "Unit Alloys",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Memento",
+    "named_or_exotic": "Memento",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+170,000 Armor",
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Equalizer",
+    "named_or_exotic": "Equalizer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lexington",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Stack Broker",
+    "talent_or_notes": "2xCHC 0xCHD; Brazen"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Brazen",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Obliterate"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Kill Confirmed"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Artificer"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Crusader"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "104,704",
+   "crit_hit_chance": "55.0%",
+   "crit_hit_damage": "93.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Memento; SHD 37068; PvP 41,839; Armor dmg 0%; Health dmg 21%; Range 31; Expertise +30% WD; All Weapons Damage Bonus 85%; AR bonus 30%; Artificer Hive Tier 2 +30% Tech Efficiency, Skill Repair 33%/42%; Crusader Ballistic Shield Tier 6 +30% Active Regeneration, health 4,778,083 / 6,211,507; perks Killer, Flatline, Brazen, Back and Forth, Pummel; cards Dark Winter, Chameleon; Lexington 854,535 / 870,781 / 706,227 / 907,623"
+ },
+ {
+  "file": "3.14-B SB Tempest TechTank.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   },
+   {
+    "name": "Douglas & Harding",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Memento",
+    "named_or_exotic": "Memento",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+170,000 Armor",
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lexington",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Stack Broker",
+    "talent_or_notes": "2xCHC 0xCHD; Brazen"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Tempest",
+    "talent_or_notes": "Restrained; +10% DMG to target out of cover"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Brazen",
+   "Restrained"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Obliterate"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Kill Confirmed"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Artificer"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Bulwark"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "149,886",
+   "crit_hit_chance": "55.0%",
+   "crit_hit_damage": "93.0%",
+   "headshot_damage": "120.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Memento; SHD 37068; PvP 49,912; Armor dmg 0%; Health dmg 0%; Range 12; Expertise +30% WD; All Weapons Damage Bonus 85%; Pistol Damage Bonus 54%; Artificer Hive Tier 2 +25% Tech Efficiency; Bulwark Ballistic Shield Tier 6 +25% Active Regeneration, health 13,537,900 / 17,599,270; card Intimidate chest; Tempest 709,137 / 1,150,052"
+ },
+ {
+  "file": "3.14-C SB TechTank Chest.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Česká Výroba s.r.o.",
+    "pieces": 1
+   },
+   {
+    "name": "Striker's Battlegear",
+    "pieces": 4
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Memento",
+    "named_or_exotic": "Memento",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+170,000 Armor",
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lexington",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Stack Broker",
+    "talent_or_notes": "2xCHC 0xCHD; Brazen"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Brazen",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Press the Advantage"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Kill Confirmed"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Artificer"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Crusader"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "104,704",
+   "crit_hit_chance": "57.0%",
+   "crit_hit_damage": "105.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Memento; SHD 37156; PvP 41,839; Armor dmg 0%; Health dmg 21%; Range 31; Expertise +30% WD; All Weapons Damage Bonus 85%; AR bonus 30%; Artificer Hive Tier 2 +30% Tech Efficiency; Crusader Shield Tier 6 +30% Active Regeneration; perks Killer, Flatline, Brazen, Back and Forth, Pummel; Lexington 1,004,454 / 1,278,396"
+ },
+ {
+  "file": "3.15-A CoCo TechTank.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Concentrated Company",
+    "pieces": 4
+   },
+   {
+    "name": "Unit Alloys",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "Memento",
+    "named_or_exotic": "Memento",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+170,000 Armor",
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "Equalizer",
+    "named_or_exotic": "Equalizer",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Lexington",
+    "talent_or_notes": "3xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Pestilence",
+    "talent_or_notes": "Plague of the Outcasts; +6.0% Damage to Armor"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Plague of the Outcasts",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Perfect Obliterate"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Kill Confirmed"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Artificer"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Crusader"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "109,574",
+   "crit_hit_chance": "60.0%",
+   "crit_hit_damage": "81.0%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Memento; SHD 34931; PvP 43,785; Armor dmg 0%; Health dmg 21%; Range 31; Expertise +30% WD; All Weapons Damage Bonus 95%; AR bonus 30%; Artificer Hive Tier 2 +30% Tech Efficiency; Crusader Shield Tier 6; Lexington 1,130,246 / 1,368,359"
+ },
+ {
+  "file": "3.16-A HE PFE SMG.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Legatus S.p.A.",
+    "pieces": 2
+   },
+   {
+    "name": "5.11 Tactical",
+    "pieces": 1
+   },
+   {
+    "name": "Palisade Steelworks",
+    "pieces": 2
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "Coyote's Mask",
+    "named_or_exotic": "Coyote's Mask",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+13.0% Protection from Elites"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+13.0% Protection from Elites"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+10.0% Armor on Kill",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170,000 Armor",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Vector SBR .45 ACP",
+    "talent_or_notes": "0xCHC 3xCHD; Measured"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Scorpio",
+    "talent_or_notes": "Septic Shock"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "TDI \"Kard\" Custom",
+    "talent_or_notes": "Sledgehammer"
+   }
+  ],
+  "weapon_talents": [
+   "Measured",
+   "Septic Shock",
+   "Sledgehammer"
+  ],
+  "gear_talents": [
+   {
+    "slot": "Chest",
+    "name": "Adrenaline Rush"
+   },
+   {
+    "slot": "Backpack",
+    "name": "Intimidate"
+   },
+   {
+    "slot": "",
+    "name": "Pack Instincts"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "91,538",
+   "crit_hit_chance": "60.0%",
+   "crit_hit_damage": "147.0%",
+   "headshot_damage": "70.0%",
+   "armor": "1,287,017",
+   "skill_tier": ""
+  },
+  "notes": "Overlay Coyote's Mask; SHD 37213; PvP 30,482; Armor dmg 0%; Health dmg 0%; Range 15; Expertise +30% WD; All Weapons Damage Bonus 85%; SMG bonus 40%; Protection from Elites 75.0%; card Tinkerer; perks Killer, Measured, Fast Hands; Vector SBR 349,043 / 438,871; 506,767 / 637,185"
+ },
+ {
+  "file": "S.01 Purple Haze.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Grupo Sombra S.A.",
+    "pieces": 1
+   },
+   {
+    "name": "Providence Defense",
+    "pieces": 3
+   },
+   {
+    "name": "Česká Výroba s.r.o.",
+    "pieces": 1
+   },
+   {
+    "name": "Fenris Group AB",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+4.0% Weapon Handling",
+     "+9.6% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+10.9% Weapon Damage",
+     "+4.3% Critical Hit Chance",
+     "+10.5% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+7.3% Critical Hit Damage",
+     "+2.1% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+13.0% Weapon Damage",
+     "+10.8% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+13.0% Weapon Damage",
+     "+10.6% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+13.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+3.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "CTAR-21",
+    "talent_or_notes": "2xCHC 1xCHD; +12.9% Assault Rifle Damage, +18.0% Health Damage"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Military MK46",
+    "talent_or_notes": "2xCHC 1xCHD; +15.0% LMG Damage, +10% DMG to target out of cover"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Prophet",
+    "talent_or_notes": ""
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Strained"
+  ],
+  "gear_talents": [
+   {
+    "slot": "",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "",
+    "name": "Obliterate"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Hive",
+    "variant": "Reviver"
+   },
+   {
+    "name": "Pulse",
+    "variant": "Scanner"
+   },
+   {
+    "name": "Pulse",
+    "variant": "Banshee"
+   },
+   {
+    "name": "Drone",
+    "variant": "Fixer"
+   },
+   {
+    "name": "Ballistic Shield",
+    "variant": "Crusader"
+   }
+  ],
+  "stats": {
+   "weapon_damage": "94,769",
+   "crit_hit_chance": "57.4%",
+   "crit_hit_damage": "141.8%",
+   "headshot_damage": "88.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Overlay 'Superior' (purple quality items); SHD 34924; PvP 37,869; Armor dmg 0%; Health dmg 18.0%; Range 32; All Weapons Damage Bonus 89.9%; AR bonus 40%; Updated Y7S3; CTAR-21 428,463 / 549,389; Military MK46 459,021 / 613,181"
+ },
+ {
+  "file": "S.02 Purple Two _ Turret Boogaloo.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Wyvern Wear",
+    "pieces": 1
+   },
+   {
+    "name": "Empress International",
+    "pieces": 3
+   },
+   {
+    "name": "Hana-U Corporation",
+    "pieces": 2
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+10.0% Skill Damage",
+     "+9.5% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.9% Skill Haste",
+     "+10.0% Skill Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+10.0% Skill Damage",
+     "+8.2% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+10.0% Skill Damage",
+     "+8.8% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+6.0% Critical Hit Chance",
+     "+9.6% Skill Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+1 Skill Tier",
+     "+4.5% Critical Hit Chance",
+     "+10.0% Skill Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "",
+    "talent_or_notes": "3xCHC 0xCHD; In Sync"
+   },
+   {
+    "slot": "Secondary",
+    "name": "",
+    "talent_or_notes": "3xCHC 0xCHD; Future Perfect"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Future Perfect"
+   }
+  ],
+  "weapon_talents": [
+   "In Sync",
+   "Future Perfect",
+   "Future Perfect"
+  ],
+  "gear_talents": [
+   {
+    "slot": "",
+    "name": "Tech Support"
+   },
+   {
+    "slot": "",
+    "name": "Kinetic Momentum"
+   }
+  ],
+  "skills": [
+   {
+    "name": "Assault Turret",
+    "variant": ""
+   },
+   {
+    "name": "Striker Drone",
+    "variant": ""
+   }
+  ],
+  "stats": {
+   "weapon_damage": "76,987",
+   "crit_hit_chance": "35.5%",
+   "crit_hit_damage": "71.5%",
+   "headshot_damage": "75.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 26906; PvP 30,764; Armor dmg 0%; Health dmg 13.0%; Range 31; Reload Time 2.2; All Weapons Damage Bonus 10.0%; AR bonus 30%; Assault Turret Tier 6 +25% damage, dmg 143,077, health 6,515,181; Striker Drone Tier 6 +25%, dmg 89,423; skill totals 207,461 / 129,663; 236,329 / 147,705; 277,075 / 173,172"
+ },
+ {
+  "file": "S.03 Purple Three _ Back with a Vigilance.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "Habsburg Guard",
+    "pieces": 2
+   },
+   {
+    "name": "Airaldi Holdings",
+    "pieces": 3
+   },
+   {
+    "name": "Providence Defense",
+    "pieces": 1
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+7.4% Headshot Damage",
+     "+5.0% Weapon Handling"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+12.0% Weapon Damage",
+     "+6.9% Headshot Damage",
+     "+5.0% Weapon Handling"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+5.5% Weapon Handling",
+     "+3.3% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.9% Headshot Damage",
+     "+5.0% Weapon Handling"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+7.8% Headshot Damage",
+     "+5.5% Weapon Handling"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+5.0% Weapon Handling",
+     "+7.2% Headshot Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "The White Death",
+    "talent_or_notes": "1xWD 1xHSD 1xStab; +13.0% Marksman Rifle Damage, +71.0% Headshot Damage; Determined"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Oh Carol",
+    "talent_or_notes": "+11.5% Marksman Rifle Damage, +89.0% Headshot Damage"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "",
+    "talent_or_notes": "Sledgehammer"
+   }
+  ],
+  "weapon_talents": [
+   "Determined",
+   "Sledgehammer"
+  ],
+  "gear_talents": [
+   {
+    "slot": "",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "",
+    "name": "Headhunter"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "1,046,746",
+   "crit_hit_chance": "10.0%",
+   "crit_hit_damage": "40.0%",
+   "headshot_damage": "229.5%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 8073; PvP 278,853; Armor dmg 5.0%; Health dmg 0.0%; Range 50; Reload 3.0; All Weapons Damage Bonus 102%; Marksman Rifle bonus 58%; purple quality items; Level 36; White Death 4311283/9700388/16436768/20666684; Oh Carol 2687448/6046759/10245898/12640960; skill names unreadable"
+ },
+ {
+  "file": "S.04 Improv HH MMR.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "No Gearset / Brand",
+    "pieces": 6
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage",
+     "+10.0% Headshot Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+10.0% Headshot Damage",
+     "+8.0% Weapon Handling",
+     "+10.0% Headshot Damage"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "Oh Carol",
+    "talent_or_notes": "Twinkling Lights"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Ekim's Long stick",
+    "talent_or_notes": "1xWD 1xHSD 1xStab; Perfect Ranger"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "The Harvest",
+    "talent_or_notes": "Determined"
+   }
+  ],
+  "weapon_talents": [
+   "Twinkling Lights",
+   "Perfect Ranger",
+   "Determined"
+  ],
+  "gear_talents": [
+   {
+    "slot": "",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "",
+    "name": "Headhunter"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "997,196",
+   "crit_hit_chance": "10.0%",
+   "crit_hit_damage": "45.0%",
+   "headshot_damage": "327.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "SHD 2932; PvP 265,653; Armor dmg 0%; Health dmg 0%; Range 50; Reload 2.9; All Weapons Damage Bonus 100%; Marksman Rifle bonus 30%; card The White Death 6825555/15357500/24574556; NinjaBike Messenger Backpack card; Oh Carol 5854787/13173272/21435976; Ekim's Long stick 6098804/13722310/22312680; skill names unreadable"
+ },
+ {
+  "file": "S.05.11 HE Red 5.11 (variant 5.11) 5.11.jpg",
+  "specialization": "",
+  "gear_sets_brands": [
+   {
+    "name": "5.11 Tactical",
+    "pieces": 6
+   }
+  ],
+  "gear_pieces": [
+   {
+    "slot": "Mask",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Backpack",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Chest",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+170 000 Protection",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Gloves",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   },
+   {
+    "slot": "Holster",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+6.0% Critical Hit Chance",
+     "+12.0% Critical Hit Damage"
+    ]
+   },
+   {
+    "slot": "Knee pads",
+    "name_or_brand": "5.11 Tactical",
+    "named_or_exotic": "",
+    "attributes": [
+     "+15.0% Weapon Damage",
+     "+12.0% Critical Hit Damage",
+     "+6.0% Critical Hit Chance"
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "slot": "Primary",
+    "name": "First Sight",
+    "talent_or_notes": "2xCHC 0xCHD; Killer"
+   },
+   {
+    "slot": "Secondary",
+    "name": "Bell Ringer",
+    "talent_or_notes": "1xCHC 2xCHD; +9.5% Critical Hit Chance; Measured"
+   },
+   {
+    "slot": "Sidearm",
+    "name": "Quickstep",
+    "talent_or_notes": "Sport Mode"
+   }
+  ],
+  "weapon_talents": [
+   "Killer",
+   "Measured",
+   "Sport Mode"
+  ],
+  "gear_talents": [
+   {
+    "slot": "",
+    "name": "Vigilance"
+   },
+   {
+    "slot": "",
+    "name": "Obliterate"
+   }
+  ],
+  "skills": [],
+  "stats": {
+   "weapon_damage": "167,938",
+   "crit_hit_chance": "56.0%",
+   "crit_hit_damage": "153.0%",
+   "headshot_damage": "105.0%",
+   "armor": "",
+   "skill_tier": ""
+  },
+  "notes": "Updated Y7S3; SHD 10127; PvP 67,108; Armor dmg 0%; Health dmg 21.0%; Range 27; Expertise +5.0% WD; All Weapons Damage Bonus 90%; AR bonus 30%; gear attribute lines also shown in German/French/Polish/Italian/Spanish; cards: The Sleigher, Cooler, Overlord; First Sight 865,191 / 1,146,445; skill icons unreadable"
+ }
+]
