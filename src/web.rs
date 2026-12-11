@@ -15,6 +15,7 @@ use std::collections::HashMap;
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex};
 
+mod checklist;
 mod style;
 use style::{CSS, JS};
 
@@ -210,6 +211,7 @@ fn make_router(app: Arc<App>) -> Router {
         .route("/guide", get(guide))
         .route("/rec-weapons", get(rec_weapons))
         .route("/game", get(game))
+        .route("/checklist", get(checklist))
         .route("/img/{file}", get(image))
         .with_state(app)
 }
@@ -268,7 +270,7 @@ pub async fn export(db_path: &std::path::Path, out: &std::path::Path) -> Result<
     for (n, slug) in &imgs { std::fs::copy(app.builds_dir.join(n), out.join("img").join(slug))?; }
 
     // route list
-    let mut routes: Vec<String> = vec!["/".into(), "/game".into(), "/builds".into(), "/guide".into(), "/rec-weapons".into()];
+    let mut routes: Vec<String> = vec!["/".into(), "/game".into(), "/checklist".into(), "/builds".into(), "/guide".into(), "/rec-weapons".into()];
     let mut search_index: Vec<Value> = Vec::new();
     {
         let conn = app.db.lock().unwrap();
@@ -412,6 +414,7 @@ fn layout(title: &str, active: &str, q: &str, body: &str) -> Html<String> {
         }
         nav.push_str(&format!("<div class=\"grp{}\"><span>{g} ▾</span><div class=\"menu\">{items}</div></div>", if on { " on" } else { "" }));
     }
+    nav.push_str(&format!("<a class=\"solo{}\" href=\"/checklist\">Checklist</a>", if active == "/checklist" { " on" } else { "" }));
     nav.push_str(&format!("<a class=\"solo{}\" href=\"/game\">Game Status</a>", if active == "/game" { " on" } else { "" }));
     Html(format!(
         r#"<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -421,6 +424,42 @@ fn layout(title: &str, active: &str, q: &str, body: &str) -> Html<String> {
 <main>{body}</main><div id="zoom"></div><script>{JS}</script></body></html>"#,
         t = esc(title), q = attr(q)
     ))
+}
+
+async fn checklist(State(app): St) -> Result<Html<String>, (StatusCode, String)> {
+    let conn = app.db.lock().unwrap();
+    let col = |sql: &str| -> Vec<String> {
+        conn.prepare(sql).and_then(|mut st| st.query_map([], |r| r.get::<_, String>(0)).map(|r| r.flatten().collect())).unwrap_or_default()
+    };
+    let classes = col("SELECT DISTINCT category FROM weapons WHERE category<>'' ORDER BY category");
+    let skills = col("SELECT DISTINCT skill FROM skills WHERE skill<>'' AND skill NOT LIKE 'Unknown%' ORDER BY skill");
+    let row = |id: &str, name: &str, href: &str, tone: &str| format!(
+        "<div class=\"cl-row\" data-id=\"{}\" style=\"--tone:{tone}\"><a class=\"nm\" href=\"{}\">{}</a>\
+         <label>Level <span class=\"cl-step\"><button data-d=\"-1\">−</button><input type=\"number\" class=\"lvl\" min=\"0\"><button data-d=\"1\">+</button></span></label>\
+         <label>Target <input type=\"number\" class=\"tgt\" min=\"0\"></label><div class=\"cl-bar\"><i></i></div><div class=\"cl-left\"></div>\
+         <input class=\"note\" placeholder=\"Note (e.g. needs 2 more weapon kills)\"><span></span></div>",
+        attr(id), attr(href), esc(name));
+    let group = |title: &str, tone: &str, rows: String| format!(
+        "<div class=\"cl-grp\" style=\"--tone:{tone}\"><h2>{title}</h2><small></small></div><div>{rows}</div>");
+    let weapons: String = classes.iter().map(|c| row(&format!("w:{c}"), c, &format!("/t/weapons?q={}", urlenc(c)), OFFENSE)).collect();
+    let skill_rows: String = skills.iter().map(|k| row(&format!("s:{k}"), k, "/t/skills", SKILL)).collect();
+    let body = format!(
+        "<style>{}</style><h1>Proficiency Checklist</h1>\
+         <p class=\"intro\">Track what still needs levelling: weapon classes, skills and armor. Set a level and a target for each row; the bar and the “to go” count update as you play. Progress is saved in <b>this browser</b> only. Use Export to back it up or move it to another device.</p>\
+         <div class=\"cl-top\"><div class=\"cl-sum\"><div><b id=\"s-done\">0</b><span>at target</span></div><div><b id=\"s-left\">0</b><span>levels still to go</span></div><div><b id=\"s-next\">—</b><span>closest to done</span></div></div><span class=\"cl-sp\"></span>\
+         <button class=\"cl-btn\" data-f=\"all\">All</button><button class=\"cl-btn\" data-f=\"todo\">Needs levelling</button><button class=\"cl-btn\" data-f=\"done\">Done</button>\
+         <button class=\"cl-btn\" id=\"cl-alltgt\">Set all targets…</button><button class=\"cl-btn\" id=\"cl-export\">Export</button><button class=\"cl-btn\" id=\"cl-import\">Import</button><button class=\"cl-btn danger\" id=\"cl-reset\">Reset</button>\
+         <input type=\"file\" id=\"cl-file\" accept=\"application/json\" hidden></div>\
+         {}{}{}\
+         <div class=\"cl-grp\" id=\"cl-custom-grp\" style=\"--tone:#8b97ad;display:none\"><h2>Your own</h2><small></small></div><div id=\"cl-custom\"></div>\
+         <div class=\"cl-add\"><input id=\"cl-name\" placeholder=\"Add your own row (e.g. Specialization, Season Pass, a weapon)\"><button class=\"cl-btn\" id=\"cl-addbtn\">Add row</button></div>\
+         <p class=\"cl-hint\">Levels are free numbers, so use whatever grade or rank the game shows you. The default target is 30, the Expertise cap; change it per row or with “Set all targets…”.</p>\
+         <script>{}</script>",
+        checklist::CSS,
+        group("Weapon classes", OFFENSE, weapons), group("Skills", SKILL, skill_rows),
+        group("Armor", DEFENSE, row("a:armor", "Armor", "/t/attributes", DEFENSE)),
+        checklist::JS);
+    Ok(layout("Checklist", "/checklist", "", &body))
 }
 
 fn err500(e: impl std::fmt::Display) -> (StatusCode, String) { (StatusCode::INTERNAL_SERVER_ERROR, format!("error: {e}")) }

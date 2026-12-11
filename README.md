@@ -6,6 +6,7 @@ A searchable, colour-coded reference for **The Division 2** (current as of Year 
 - **Systems:** specializations (with perks), attributes, skills and skill-tier stats
 - **Builds:** a gallery of 88 screenshot builds, an iKia-style recommended-builds guide, and rated recommended weapons. Every build links back to the items it uses
 - **Where and how to get things:** each item carries a source or drop location, release, and, where researched, a source link
+- **Proficiency checklist** (`/checklist`): set a level and target for each weapon class, skill and armor, with progress bars, a "needs levelling" filter, notes, your own extra rows, and JSON export/import. Progress is stored in your browser (localStorage), so it works locally and on the deployed site, but **is not shared between browsers or devices** — use Export/Import to move it
 - Click any row for a detail page; everything cross-links (weapon ↔ talent ↔ named version ↔ builds)
 
 It runs two ways:
